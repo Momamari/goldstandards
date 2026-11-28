@@ -1,0 +1,1306 @@
+Unnamed: 0,title,item,task,worker,label,ds_groundtruth,mace_ground_truth,glad_ground_truth,model,classifier_results
+18725,Effi Briest,Als er aber die Gläser nehmen wollte,12,gold_standard,stative_event,process,process,process,effi,process
+18764,Effi Briest,Und da klappt denn einer zusammen,25,gold_standard,non_event,non_event,process,process,effi,non_event
+18785,Effi Briest,nur freilich im kleinen,32,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+18788,Effi Briest,Aber sehen Sie nur,33,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+18806,Effi Briest,müssen Sie mir 'was anderes erzählen,39,gold_standard,non_event,non_event,non_event,non_event,effi,process
+18812,Effi Briest,Sie konnten es mir ersparen,41,gold_standard,non_event,non_event,non_event,non_event,effi,process
+18872,Effi Briest,vielleicht war er auch ein Tenor,61,gold_standard,non_event,non_event,non_event,non_event,effi,process
+18884,Effi Briest,"Ich bekenne Ihnen offen, Innstetten",65,gold_standard,process,process,process,process,effi,process
+18920,Effi Briest,In ihrem zwischen ihren zwei Wohnzimmern gelegenen gemeinschaftlichen Salon mit Blick auf den Garten stand ein Polysanderflügel,77,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+18923,Effi Briest,"Ach, gnädigste Frau",78,gold_standard,non_event,non_event,non_event,non_event,effi,process
+18965,Effi Briest,und vielleicht auch die Briest's,92,gold_standard,non_event,non_event,non_event,non_event,effi,process
+19016,Effi Briest,Kurz vor zehn hielt Innstetten vor seiner Wohnung,109,gold_standard,process,process,process,process,effi,process
+19040,Effi Briest,Ich kann's aushalten,117,gold_standard,stative_event,non_event,non_event,non_event,effi,process
+19115,Effi Briest,Das war immer Hulda's Sache,142,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+19127,Effi Briest,und beide gingen auch darauf ein,146,gold_standard,process,process,process,process,effi,process
+19151,Effi Briest,wenn Sie mir andere Geschichten erzählten,154,gold_standard,non_event,non_event,non_event,non_event,effi,process
+19214,Effi Briest,Aber 'mal kommt es,175,gold_standard,non_event,non_event,process,process,effi,process
+19244,Effi Briest,darin eingelegt aber waren Geldscheine mit einem breiten Papierstreifen drum herum,185,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+19277,Effi Briest,Oder doch lieber nicht,196,gold_standard,non_event,non_event,non_event,non_event,effi,process
+19328,Effi Briest,und so waren diese Ausflüge bei grauem Himmel und lärmender Brandung fast noch schöner,213,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+19352,Effi Briest,"Am andern Abend, wie verabredet, reiste Innstetten",221,gold_standard,process,process,process,process,effi,process
+19400,Effi Briest,das da oben,237,gold_standard,non_event,non_event,non_event,non_event,effi,process
+19409,Effi Briest,"Übrigens hat Crampas ein Talent, die arme Frau zu eskamotieren",240,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+19457,Effi Briest,Kruse kam,256,gold_standard,process,process,process,process,effi,process
+19505,Effi Briest,ein wahres Kunststück,272,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+19514,Effi Briest,ganz ohne Dich kann ich nicht sein,275,gold_standard,non_event,non_event,non_event,non_event,effi,process
+19535,Effi Briest,und wenn die Mama davon erzählt,282,gold_standard,process,process,process,process,effi,non_event
+19547,Effi Briest,so gab Kruse den Pferden auch schon einen Peitschenknips,286,gold_standard,process,process,process,process,effi,process
+19607,Effi Briest,es war der fünfte Tag,306,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+19700,Effi Briest,daß Ihr da seid,337,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+19778,Effi Briest,mit der er Crampas gehorchte,363,gold_standard,process,process,process,process,effi,process
+19784,Effi Briest,dahin ging ein weiterer Beschluß,365,gold_standard,process,process,process,process,effi,process
+19811,Effi Briest,dieser Schloon ist eigentlich bloß ein kümmerliches Rinnsal,374,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+19835,Effi Briest,"und Wüllersdorf war sogar, freilich vor einer Reihe von Jahren schon, in den verschiedensten kleinen Nestern der Provinz Posen gewesen",382,gold_standard,process,process,process,stative_event,effi,process
+19850,Effi Briest,oder einen Frühapfel vom Zweig brach,387,gold_standard,process,process,process,process,effi,process
+19886,Effi Briest,Erst ist es 'was,399,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+19907,Effi Briest,und lenkte die Aufmerksamkeit der Damen auf ein schönes Fräulein von Stojentin,406,gold_standard,process,process,process,process,effi,process
+20018,Effi Briest,wenn wir auf der Reise sind,443,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20036,Effi Briest,Wo warst Du,449,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20051,Effi Briest,da fiel es allmählich von ihr ab,454,gold_standard,process,process,process,process,effi,process
+20147,Effi Briest,Niemeyer sagte nachher sogar,486,gold_standard,process,non_event,process,process,effi,non_event
+20201,Effi Briest,Dann hätte Wüllersdorf gesagt,504,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20210,Effi Briest,und fand es auch natürlich,507,gold_standard,stative_event,process,process,process,effi,process
+20216,Effi Briest,Innstetten aber nickte halb zustimmend,509,gold_standard,process,process,process,process,effi,process
+20237,Effi Briest,und erzählte,516,gold_standard,process,process,process,process,effi,process
+20249,Effi Briest,Du meintest Innstetten,520,gold_standard,process,process,process,process,effi,process
+20252,Effi Briest,da liegt etwas,521,gold_standard,process,process,process,process,effi,non_event
+20285,Effi Briest,sagte Johanna,532,gold_standard,process,process,process,process,effi,process
+20297,Effi Briest,Du weißt schon,536,gold_standard,stative_event,process,process,process,effi,process
+20351,Effi Briest,"verzeih' den Berolinismus, Luise",554,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20417,Effi Briest,Was heißt der arme Major,576,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+20429,Effi Briest,Auch das nicht 'mal,580,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+20453,Effi Briest,das Wetter war herrlich,588,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+20468,Effi Briest,Desto schlimmer,593,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20486,Effi Briest,"da faßt ihn eine Sehnsucht, auch mit in die Kirche zu gehen",599,gold_standard,change_of_state,stative_event,stative_event,stative_event,effi,process
+20516,Effi Briest,Und vielleicht eher als Du,609,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20525,Effi Briest,Innstetten und Annie saßen sich eine Weile stumm gegenüber,612,gold_standard,process,process,process,process,effi,process
+20570,Effi Briest,Fürsten legen auch immer die Uniform aus der Gegend des anderen an,627,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+20609,Effi Briest,wie unsere Johanna hat,640,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+20651,Effi Briest,Diese letztere durfte man nämlich nicht eigentlich korpulent nennen,654,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20669,Effi Briest,aber er selber froh im Herzen,660,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20696,Effi Briest,Verzeih',669,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20723,Effi Briest,ein Einschenkekunststück,678,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+20741,Effi Briest,ob die ‚Seejungfrau‘ noch einmal sichtbar werden würde,684,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20753,Effi Briest,Noch an demselben Tage hatte sich Baron Innstetten mit Effi Briest verlobt,688,gold_standard,change_of_state,change_of_state,change_of_state,change_of_state,effi,process
+20768,Effi Briest,und Gitterfenster anschaffen,693,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20789,Effi Briest,und Du sitzest dabei,700,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20840,Effi Briest,so werdet ihr eine Musterehe führen,717,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+20858,Effi Briest,Keine Zucht,723,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20873,Effi Briest,daß ich in irgend einer ganz alltäglichen Beleidigungssache zum guten rede,728,gold_standard,non_event,non_event,process,process,effi,process
+20924,Effi Briest,die drei Sturmtage gebracht hatten,745,gold_standard,process,process,process,stative_event,effi,process
+20927,Effi Briest,wie man's nehmen will,746,gold_standard,non_event,non_event,process,process,effi,non_event
+20939,Effi Briest,aber trotzdem,750,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20951,Effi Briest,und zumal wir Frauen,754,gold_standard,non_event,non_event,non_event,non_event,effi,process
+20969,Effi Briest,Niemand erheiterte sich dabei mehr als Effi,760,gold_standard,process,non_event,non_event,non_event,effi,process
+21002,Effi Briest,Aber ich sehe,771,gold_standard,process,process,process,process,effi,process
+21032,Effi Briest,dann soll es im ganzen Ministerium heißen,781,gold_standard,non_event,non_event,process,process,effi,process
+21074,Effi Briest,"und freut sich, Dich wiederzusehen",795,gold_standard,stative_event,process,process,process,effi,process
+21080,Effi Briest,Dazu kommt noch,797,gold_standard,process,process,process,process,effi,process
+21104,Effi Briest,Herr Geheimrat,805,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21107,Effi Briest,daß er pünktlich um zwei Uhr über den Marktplatz fahren,806,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21248,Effi Briest,das ist kein richtiges Berliner Leben,853,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21356,Effi Briest,was Sie eigentlich sagen wollten,889,gold_standard,process,process,process,process,effi,process
+21362,Effi Briest,Ich hatte auch einen ausgezeichneten Mann,891,gold_standard,stative_event,process,process,process,effi,non_event
+21371,Effi Briest,Einfälle,894,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21383,Effi Briest,Die Zwicker lächelte,898,gold_standard,process,process,process,process,effi,process
+21392,Effi Briest,Unter sechs Kameraden — natürlich beste Tänzer — wird gar nicht angenommen,901,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21473,Effi Briest,was ein Scheitel ist,928,gold_standard,non_event,non_event,stative_event,stative_event,effi,non_event
+21476,Effi Briest,Und nun stieg man ab,929,gold_standard,process,process,process,process,effi,process
+21527,Effi Briest,"Hier laß halten, Geert",946,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21536,Effi Briest,die ganz nach dem Vater schlugen,949,gold_standard,stative_event,process,process,process,effi,process
+21587,Effi Briest,auch Vetter Briest,966,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21590,Effi Briest,Der „Schritt vom Wege“ kam wirklich zu stande,967,gold_standard,process,process,process,process,effi,process
+21653,Effi Briest,Und ich bin egoistisch genug,988,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+21656,Effi Briest,"Ja, wenn ich durchaus sprechen soll",989,gold_standard,non_event,non_event,process,process,effi,process
+21695,Effi Briest,"amüsierte sich über das ,Wohlgeboren‘",1002,gold_standard,stative_event,process,process,process,effi,process
+21722,Effi Briest,Bist Du einverstanden,1011,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21809,Effi Briest,aber es ist wegen Rollo,1040,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+21815,Effi Briest,lachte Crampas,1042,gold_standard,process,process,process,process,effi,process
+21845,Effi Briest,In diesem Augenblicke hielt der Schlitten,1052,gold_standard,process,process,process,change_of_state,effi,process
+21848,Effi Briest,ich liebe sie so wie Du,1053,gold_standard,stative_event,process,process,process,effi,process
+21872,Effi Briest,Das Wetter war schön,1061,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+21875,Effi Briest,"Nur zwei, drei Briefe waren adressiert",1062,gold_standard,stative_event,process,process,process,effi,process
+21881,Effi Briest,"die, von der Steintreppe her, mit ihrem Taschentuche winkte",1064,gold_standard,process,process,process,process,effi,process
+21899,Effi Briest,sie nimmt sichtlich ab,1070,gold_standard,change_of_state,process,process,stative_event,effi,process
+21926,Effi Briest,Das mit der Mole kann nachher kommen,1079,gold_standard,non_event,non_event,non_event,non_event,effi,process
+21947,Effi Briest,wenn er wieder heil heraus war,1086,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+21953,Effi Briest,als die große Berliner Woche nun wirklich da war,1088,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22010,Effi Briest,oder über eine andere zu Gericht sitzt,1107,gold_standard,non_event,non_event,process,process,effi,process
+22049,Effi Briest,ich hab' es seit lange satt,1120,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22052,Effi Briest,das war der Umstand,1121,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22067,Effi Briest,Der alte Niemeyer kam in arge Verlegenheit über diese fortgesetzten spitzen Redensarten ohne Bildung und Anstand,1126,gold_standard,change_of_state,process,process,process,effi,process
+22070,Effi Briest,weil sie schon im Rücken ihrer Verfolger war,1127,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22091,Effi Briest,Er ist ja wie geschaffen dazu,1134,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22094,Effi Briest,Wollen wir nachexerzieren,1135,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22109,Effi Briest,Einer dieser Wagen war an seinen altmodisch hohen Rädern deutlich zu erkennen,1140,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22130,Effi Briest,Namen von geradezu brutalem Charakter,1147,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22151,Effi Briest,was sie sonst vielleicht einfach erheitert hätte,1154,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22190,Effi Briest,So nahm er denn auch seinerseits eine Cigarre,1167,gold_standard,process,process,process,process,effi,process
+22319,Effi Briest,oder auf der Mole spazieren gingen,1210,gold_standard,process,process,process,process,effi,process
+22424,Effi Briest,und um seine Mundwinkel sah ich ein Zittern,1245,gold_standard,process,process,process,process,effi,process
+22427,Effi Briest,Dieser nickte mechanisch zustimmend,1246,gold_standard,process,process,process,process,effi,process
+22439,Effi Briest,Übrigens Midshipman oder Schiffsjunge,1250,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22460,Effi Briest,wenigstens jetzt nicht,1257,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22469,Effi Briest,denn meiner hätte so 'was nicht gethan,1260,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22487,Effi Briest,und auf das Ganze haben wir beständig Rücksicht zu nehmen,1266,gold_standard,non_event,non_event,process,process,effi,process
+22535,Effi Briest,die doch die Hauptsache bleibt,1282,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22544,Effi Briest,sie spricht immer so still vor sich hin,1285,gold_standard,process,process,process,stative_event,effi,process
+22601,Effi Briest,"und als sie, Effi, beispielsweise neulich von Nana gesprochen",1304,gold_standard,process,process,process,process,effi,process
+22616,Effi Briest,"Lassen Sie's gut sein, Roswitha",1309,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+22619,Effi Briest,und ein wahres Glück,1310,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22625,Effi Briest,der Geist der Zeit aber zu mächtig sei,1312,gold_standard,stative_event,non_event,non_event,non_event,effi,process
+22628,Effi Briest,aber Johanna ist eine kluge Person,1313,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+22700,Effi Briest,Es geht nicht,1337,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22733,Effi Briest,von denen Vetter Briest mit Vorliebe behauptete,1348,gold_standard,process,process,process,process,effi,process
+22754,Effi Briest,Effi erholte sich,1355,gold_standard,process,process,process,process,effi,process
+22844,Effi Briest,und seine Stimme wurde freundlicher,1385,gold_standard,process,process,process,stative_event,effi,process
+22853,Effi Briest,Innstetten empfand das tief,1388,gold_standard,stative_event,process,process,process,effi,process
+22886,Effi Briest,und dann ein Chinese,1399,gold_standard,non_event,non_event,non_event,non_event,effi,process
+22898,Effi Briest,"und die falsche Weisung wurde nur gegeben, um etwaigen Zwischenfällen vorzubeugen",1403,gold_standard,process,process,process,process,effi,process
+22907,Effi Briest,wie sie ist,1406,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+23018,Effi Briest,und sagte,1443,gold_standard,process,process,process,process,effi,process
+23036,Effi Briest,"Geert, da muß ich mit hinaus",1449,gold_standard,stative_event,process,process,process,effi,process
+23060,Effi Briest,Und wenn man bloß lachte,1457,gold_standard,non_event,non_event,non_event,non_event,effi,process
+23093,Effi Briest,Gebe Gott,1468,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+23162,Effi Briest,Die Zwicker aber überflog die Friseuranzeigen,1491,gold_standard,process,process,process,process,effi,process
+23213,Effi Briest,die müde war,1508,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23303,Effi Briest,es war nicht alles so,1538,gold_standard,non_event,non_event,non_event,non_event,effi,process
+23306,Effi Briest,es ist die Rettung,1539,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23330,Effi Briest,und zweitens ist es eine grenzenlose Rücksichtslosigkeit gegen Hulda,1547,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23339,Effi Briest,Ich störe niemand gern in seiner Abendruhe,1550,gold_standard,non_event,non_event,non_event,non_event,effi,process
+23387,Effi Briest,war der Umstand,1566,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23399,Effi Briest,habe die Zwicker geantwortet,1570,gold_standard,process,process,process,process,effi,process
+23411,Effi Briest,da wollte man dann absteigen,1574,gold_standard,non_event,non_event,non_event,non_event,effi,process
+23489,Effi Briest,"und begann, mit kaltem Wasser zu kühlen",1600,gold_standard,process,process,process,process,effi,process
+23567,Effi Briest,Tapezierer Madelung ist ein Original,1626,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23582,Effi Briest,"von dem Sidonie ziemlich ausgiebig nahm, ohne Lindequist's Lächeln dabei zu bemerken",1631,gold_standard,process,process,process,process,effi,process
+23597,Effi Briest,Wenn das so weiter geht,1636,gold_standard,non_event,non_event,non_event,non_event,effi,process
+23600,Effi Briest,Daß alle diese Dinge vor Effi geheim gehalten wurden,1637,gold_standard,process,process,process,process,effi,process
+23639,Effi Briest,diese Zeilen habe ich eben bekommen,1650,gold_standard,process,process,process,process,effi,process
+23651,Effi Briest,Ich sah das so recht,1654,gold_standard,process,process,process,process,effi,process
+23684,Effi Briest,Es dunkelte noch kaum,1665,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23711,Effi Briest,wenn man zuviel gelernt habe,1674,gold_standard,non_event,non_event,process,non_event,effi,process
+23729,Effi Briest,lacht aber immer,1680,gold_standard,process,process,process,process,effi,process
+23843,Effi Briest,Crampas war sichtlich betroffen,1718,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23846,Effi Briest,wenn wir hier so ein Sanatorium anlegen könnten,1719,gold_standard,non_event,non_event,non_event,non_event,effi,process
+23891,Effi Briest,und als Innstetten punkt zwei Uhr den Marktplatz passierte,1734,gold_standard,process,process,process,process,effi,process
+23942,Effi Briest,Über das von den Sturmtagen her noch bewegte Meer goß die schon halb winterliche Novembersonne ihr fahles Licht aus,1751,gold_standard,process,process,process,process,effi,process
+23957,Effi Briest,Es lag etwas ungemein Erquickliches in dem freien und natürlichen Ton,1756,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+23996,Effi Briest,und mit einemmale die Fahrt weiter ging,1769,gold_standard,process,process,process,process,effi,process
+24026,Effi Briest,wenn nicht etwas geschieht,1779,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24116,Effi Briest,er ist ja doch nicht alt,1809,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+24131,Effi Briest,Auf Wiedersehen in Kessin,1814,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24143,Effi Briest,sagte Roswitha,1818,gold_standard,process,process,process,process,effi,process
+24149,Effi Briest,"Zwei, drei Male kam es auch über ihre Lippen",1820,gold_standard,process,process,process,process,effi,process
+24170,Effi Briest,weil sie's nicht ändern konnte,1827,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24197,Effi Briest,Und er hatte vielleicht recht,1836,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24215,Effi Briest,Aber Deine Mama haben wir vertrieben,1842,gold_standard,process,process,process,process,effi,process
+24236,Effi Briest,hoffentlich einen christlichen,1849,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+24296,Effi Briest,Der Angeredete war mittlerweile bis an den Tisch herangetreten,1869,gold_standard,process,process,process,process,effi,process
+24305,Effi Briest,als erwarte sie jeden Augenblick den Engel Gabriel,1872,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24425,Effi Briest,Ja,1912,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24440,Effi Briest,glaub' ich,1917,gold_standard,stative_event,process,process,process,effi,non_event
+24485,Effi Briest,das Haus ist abgelegen genug,1932,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+24557,Effi Briest,Das kann ich mir denken,1956,gold_standard,stative_event,process,process,process,effi,non_event
+24569,Effi Briest,Darf nicht,1960,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24584,Effi Briest,womit ich mich selbst anklage,1965,gold_standard,process,process,process,process,effi,non_event
+24614,Effi Briest,begann er,1975,gold_standard,process,process,process,process,effi,process
+24659,Effi Briest,wo das Beil fiel,1990,gold_standard,process,process,process,process,effi,process
+24668,Effi Briest,Alle Gesetzlichkeiten sind langweilig,1993,gold_standard,stative_event,non_event,stative_event,stative_event,effi,process
+24689,Effi Briest,Es heißt,2000,gold_standard,process,process,process,process,effi,process
+24692,Effi Briest,was denken Sie sich eigentlich,2001,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+24716,Effi Briest,Und nun will ich das Telegramm schicken,2009,gold_standard,stative_event,non_event,non_event,non_event,effi,process
+24725,Effi Briest,und ich bin Ihre Freundin,2012,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+24734,Effi Briest,Alles hängt am Leben,2015,gold_standard,non_event,non_event,non_event,non_event,effi,process
+24767,Effi Briest,Dann ging Johanna,2026,gold_standard,process,process,process,process,effi,process
+24770,Effi Briest,Innstetten beklagte,2027,gold_standard,process,process,process,process,effi,process
+24785,Effi Briest,und gab ihrem Manne das Geleit bis an die Waldecke,2032,gold_standard,process,process,process,process,effi,process
+24842,Effi Briest,als sie wie gewöhnlich in Front des Seitenflügels mit Effi am Arbeitstische saß,2051,gold_standard,process,process,process,process,effi,process
+24860,Effi Briest,ich weiß schon,2057,gold_standard,stative_event,process,process,process,effi,non_event
+24965,Effi Briest,sah aber,2092,gold_standard,stative_event,process,process,process,effi,process
+25022,Effi Briest,Von Crampas war kein Weihnachtsgruß eingetroffen,2111,gold_standard,non_event,non_event,process,non_event,effi,process
+25034,Effi Briest,Effi machte die Wirtin,2115,gold_standard,process,process,process,stative_event,effi,process
+25040,Effi Briest,Ja,2117,gold_standard,non_event,non_event,non_event,non_event,effi,process
+25064,Effi Briest,Der Minister war sehr gnädig,2125,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+25067,Effi Briest,Frau von Briest sah,2126,gold_standard,process,process,process,process,effi,process
+25106,Effi Briest,Das Fleisch ist schwach,2139,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+25196,Effi Briest,Es blitzt ja bis hoch in den Himmel hinauf,2169,gold_standard,process,process,process,stative_event,effi,process
+25205,Effi Briest,Wüllersdorf sah Innstetten an,2172,gold_standard,process,process,process,process,effi,non_event
+25208,Effi Briest,Und wenn Sie da stehen,2173,gold_standard,non_event,non_event,non_event,non_event,effi,process
+25229,Effi Briest,Das Hektische trat ihm ausgesprochener als früher entgegen,2180,gold_standard,stative_event,process,process,process,effi,process
+25334,Effi Briest,ja,2215,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+25346,Effi Briest,Immer vernehmlicher klang es,2219,gold_standard,process,process,process,process,effi,process
+25406,Effi Briest,Ich liebe Hulda,2239,gold_standard,stative_event,process,process,process,effi,process
+25436,Effi Briest,Bei der Emser Kur kann aber der Geheimrat zugegen sein,2249,gold_standard,non_event,non_event,non_event,non_event,effi,process
+25481,Effi Briest,alles ärgert mich,2264,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+25490,Effi Briest,weil sie das Luftbedürfnis hatte,2267,gold_standard,stative_event,process,process,process,effi,process
+25517,Effi Briest,wo die Sonne niederbrannte,2276,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+25607,Effi Briest,das Eigentliche heißt,2306,gold_standard,stative_event,process,process,process,effi,non_event
+25628,Effi Briest,daß das gnädige Fräulein zu rechter Zeit auch Toilette mache,2313,gold_standard,non_event,non_event,non_event,non_event,effi,process
+25655,Effi Briest,"Konsul Eschrich, mit dem Rettungsapparat und der Raketenbatterie, sei schon unterwegs",2322,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+25685,Effi Briest,"Also Innstetten, meine gnädigste Frau, hat außer seinem brennenden Verlangen noch eine zweite Passion",2332,gold_standard,stative_event,process,process,process,effi,process
+25718,Effi Briest,was sie alles in ihrem Hause erlebt,2343,gold_standard,process,process,process,process,effi,process
+25721,Effi Briest,"daß man sich, nach einem stillen Übereinkommen, in die Behandlung und fast auch Erziehung Annie's geteilt hatte",2344,gold_standard,process,process,process,process,effi,process
+25724,Effi Briest,"Keine Ausweichungen, Major",2345,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+25733,Effi Briest,wenn sie nur will,2348,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+25742,Effi Briest,er war allein im Coupé,2351,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+25787,Effi Briest,Er überflog die Adressen,2366,gold_standard,process,process,process,process,effi,process
+25844,Effi Briest,Es war einmal gewesen,2385,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+25853,Effi Briest,Von wem,2388,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26054,Effi Briest,Und Hochmut kommt vor dem Fall,2455,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+26087,Effi Briest,die Brandung sei viel zu stark,2466,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+26192,Effi Briest,"Und dabei flog Effi von neuem über das Rondell hin, auf den Teich zu",2501,gold_standard,process,process,process,process,effi,process
+26195,Effi Briest,Effi aber sagte,2502,gold_standard,process,process,process,process,effi,process
+26204,Effi Briest,Denn eigentlich ist man doch bei der Wahl der Mädchen in einer beständigen Verlegenheit,2505,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+26225,Effi Briest,Lassen Sie noch etwas Bleiwasser holen,2512,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26255,Effi Briest,die allen die Köpfe verdreht hat,2522,gold_standard,change_of_state,process,process,process,effi,process
+26285,Effi Briest,Zwischen Teich und Rondell aber und die Schaukel halb versteckend standen ein paar mächtige alte Platanen,2532,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+26291,Effi Briest,und darum will ich Dir die Wildheit verzeihen,2534,gold_standard,stative_event,process,process,process,effi,process
+26294,Effi Briest,es muß sein,2535,gold_standard,non_event,non_event,process,process,effi,process
+26315,Effi Briest,umgekehrt,2542,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26372,Effi Briest,so weit sich's erfüllen konnte,2561,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26426,Effi Briest,daß Annie Erbtochter sei,2579,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+26429,Effi Briest,Und alles in allem kann ich mich in Befürchtungen nicht recht zurechtfinden,2580,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26435,Effi Briest,"Nun, wenn er diese Einseitigkeit auch hätte",2582,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+26447,Effi Briest,Einem Edelmanne,2586,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26450,Effi Briest,auf dem die Stachelbeerschalen lagen,2587,gold_standard,process,process,process,process,effi,process
+26462,Effi Briest,Aber doch erziehen auf einem Umweg,2591,gold_standard,non_event,stative_event,stative_event,stative_event,effi,non_event
+26480,Effi Briest,schloß die Augen,2597,gold_standard,process,process,process,process,effi,process
+26546,Effi Briest,Er spielt nicht am Spieltisch,2619,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26564,Effi Briest,es ist gewiß,2625,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+26573,Effi Briest,der noch sichtbar sein soll,2628,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26609,Effi Briest,"Ach was, Innstetten",2640,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26645,Effi Briest,Aber schon die bloßen Namen der dabei in Frage kommenden Ortschaften umschließen eine Welt von Angst und Sorge,2652,gold_standard,stative_event,process,process,process,effi,process
+26690,Effi Briest,Sechs Jahre ist nicht lange her,2667,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26711,Effi Briest,sagte Innstetten nach einer Weile,2674,gold_standard,process,process,process,process,effi,process
+26741,Effi Briest,mit solchen Doktorfragen darfst Du mir nicht kommen,2684,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26807,Effi Briest,daß seine Stimme zitterte,2706,gold_standard,process,process,process,process,effi,process
+26822,Effi Briest,ich finde mich schon zurecht,2711,gold_standard,non_event,non_event,process,process,effi,process
+26855,Effi Briest,Mitunter erschrack sie,2722,gold_standard,process,process,process,process,effi,process
+26858,Effi Briest,und dem seine türkische Pfeife rauchenden Vater gegenüber ihren Rückplatz eingenommen hatte,2723,gold_standard,process,process,process,process,effi,process
+26864,Effi Briest,war Effi,2725,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+26873,Effi Briest,und darunter ein Kreuz,2728,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26882,Effi Briest,daß es ein Glück gebe,2731,gold_standard,stative_event,process,process,process,effi,process
+26900,Effi Briest,sogar drei,2737,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26915,Effi Briest,wenn es nu 'mal wiederkommt,2742,gold_standard,non_event,non_event,non_event,non_event,effi,process
+26963,Effi Briest,und wollten sich nicht überholen lassen,2758,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27023,Effi Briest,so glauben die Kessiner,2778,gold_standard,non_event,non_event,process,process,effi,process
+27068,Effi Briest,als er gerufen wurde,2793,gold_standard,process,process,process,process,effi,process
+27095,Effi Briest,Als er noch keine Zwanzig war,2802,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+27101,Effi Briest,Er hat sein Alter,2804,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+27245,Effi Briest,was gegen Gesetz und Gebot ist,2852,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+27275,Effi Briest,weil ich weiß,2862,gold_standard,stative_event,process,process,process,effi,process
+27296,Effi Briest,wenn die Sonnenstrahlen auf dem Eis des kleinen Teiches blitzten,2869,gold_standard,process,process,process,stative_event,effi,process
+27335,Effi Briest,daß ich unendlich unglücklich bin,2882,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+27434,Effi Briest,Nun wurde natürlich nach Dr. Hannemann gerufen,2915,gold_standard,process,process,process,process,effi,process
+27452,Effi Briest,Gieshübler an der Spitze,2921,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27485,Effi Briest,Und das bedrückt Dich jetzt,2932,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27491,Effi Briest,wo Innstetten nicht Unglaubliches erlebt hatte,2934,gold_standard,process,non_event,process,non_event,effi,process
+27551,Effi Briest,Ich weiß es nicht,2954,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27638,Effi Briest,und beinah' schreien möchte,2983,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27653,Effi Briest,ich komme noch wieder in kurze Kleider,2988,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27665,Effi Briest,und wenn dann auf dem Heimwege von dem Preise der eben eingekauften Gegenstände gesprochen wurde,2992,gold_standard,process,process,process,process,effi,process
+27686,Effi Briest,Effi — ganz im Gegensatze zu der solche „Mesquinerien“ ein für allemal sich verbittenden Mama — hatte dem Vater freudig zugestimmt,2999,gold_standard,process,process,process,process,effi,process
+27701,Effi Briest,Da hatte sich denn auch Ring patriotisch besonnen,3004,gold_standard,change_of_state,process,process,process,effi,process
+27728,Effi Briest,und jagen uns die Kugel durch den Kopf,3013,gold_standard,non_event,non_event,process,process,effi,process
+27755,Effi Briest,der nebenher trabte,3022,gold_standard,process,process,process,process,effi,process
+27761,Effi Briest,die denn auch heute wieder auf dem im vollen Schatten liegenden Fliesengange saßen,3024,gold_standard,process,process,process,process,effi,process
+27776,Effi Briest,nichts davon,3029,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27779,Effi Briest,wäre das ziemlich ungezogen,3030,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27824,Effi Briest,"eine milde, frische Luft",3045,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27848,Effi Briest,wenn sie sich ihm gegenüber aufgesteift,3053,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27866,Effi Briest,übrigens ein wundervoller Name,3059,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27878,Effi Briest,und dem entsprach denn auch das Mahl,3063,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+27890,Effi Briest,Dann bückte sie sich,3067,gold_standard,process,process,process,process,effi,process
+27923,Effi Briest,Das ist so recht das Wort,3078,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+27938,Effi Briest,In diesem öden Nest,3083,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27953,Effi Briest,aber ob wir doch vielleicht von da oben stammen,3088,gold_standard,non_event,non_event,non_event,non_event,effi,process
+27962,Effi Briest,und fügte hinzu,3091,gold_standard,process,process,process,process,effi,process
+28001,Effi Briest,Wohl möglich,3104,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28025,Effi Briest,der alte Briest gehörte zu den Wiegefanatikern,3112,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+28034,Effi Briest,Ich habe von der Zeit an einen Widerwillen gegen die Wenden,3115,gold_standard,stative_event,process,process,process,effi,process
+28058,Effi Briest,Und wie bei ihm selbst,3123,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28115,Effi Briest,"Auch Kessin mit Gieshübler und der Trippelli, mit Oberförster Ring und Sidonie Grasenabb — kam dann wohl an die Reihe",3142,gold_standard,process,process,process,stative_event,effi,process
+28127,Effi Briest,das ist seine besondere Passion,3146,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+28175,Effi Briest,und verlor ein gut Teil ihrer Reizbarkeit,3162,gold_standard,change_of_state,process,process,stative_event,effi,process
+28178,Effi Briest,als ob rote Husaren so recht eigentlich die Hüter von Paradies und Unschuld seien,3163,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+28214,Effi Briest,"Viele, viele Male war er dann des Weges hier gekommen",3175,gold_standard,process,process,process,stative_event,effi,process
+28238,Effi Briest,Da wird wohl schon mehr drin stehen,3183,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+28250,Effi Briest,daß er sich das alles ruhig gefallen läßt,3187,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28283,Effi Briest,"es liegt eine hübsche Strecke von hier fort, in Pommern, in Hinterpommern sogar",3198,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+28322,Effi Briest,der mit derselben in Berührung kam,3211,gold_standard,process,process,process,process,effi,process
+28364,Effi Briest,Und der arme Major,3225,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+28385,Effi Briest,Und als sie das so sagte,3232,gold_standard,process,process,process,process,effi,process
+28388,Effi Briest,aber zu Sorgen kam es nicht,3233,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28394,Effi Briest,"und hätte, links Basedow und rechts Pestalozzi eigentlich nach Schnepfenthal oder Bunzlau hingepaßt",3235,gold_standard,non_event,non_event,process,process,effi,process
+28418,Effi Briest,Mitunter ist es recht viel,3243,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+28442,Effi Briest,Immer dasselbe,3251,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+28448,Effi Briest,Wenn Du aber noch kleine Wünsche hegst,3253,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28499,Effi Briest,bloß wo die Binde hernehmen,3270,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28502,Effi Briest,daß es meine Freundinnen sind,3271,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+28508,Effi Briest,aber für unserein ist es nichts,3273,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28514,Effi Briest,darauf sie wuchsen,3275,gold_standard,process,process,process,process,effi,process
+28535,Effi Briest,als ob es jede Stunde vorbei sein könnte,3282,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+28658,Effi Briest,sagte Effi pikiert,3323,gold_standard,process,process,process,process,effi,process
+28703,Effi Briest,von dem Du damals sprachst,3338,gold_standard,process,process,process,process,effi,process
+28754,Effi Briest,was dabei herauskommen soll,3355,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28760,Effi Briest,zu allem andern auch noch in Not,3357,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28784,Effi Briest,und noch stiftet,3365,gold_standard,process,process,process,process,effi,process
+28799,Effi Briest,das alles sei mit einer gewissen Absicht gesprochen,3370,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28850,Effi Briest,"das, geschickt über einander getürmt, noch weit über die vor einigen Stunden aufgetragene Kaffeekuchenpyramide hinauswuchs",3387,gold_standard,process,process,process,process,effi,process
+28862,Effi Briest,Immer derselbe,3391,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28877,Effi Briest,die keine mehr ist,3396,gold_standard,non_event,non_event,non_event,non_event,effi,process
+28973,Effi Briest,etwas von der Seele herunter sprechen,3428,gold_standard,non_event,non_event,process,process,effi,non_event
+28991,Effi Briest,sag' ich,3434,gold_standard,process,process,process,process,effi,process
+29000,Effi Briest,wir können ja hinterher neue pflücken,3437,gold_standard,non_event,non_event,non_event,non_event,effi,process
+29132,Effi Briest,was Du noch weiter auf dem Herzen hast,3481,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+29204,Effi Briest,Lies,3505,gold_standard,non_event,non_event,non_event,non_event,effi,process
+29216,Effi Briest,so war die Freude doch noch eine größere,3509,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+29261,Effi Briest,und hat keinen Schneid,3524,gold_standard,non_event,non_event,non_event,non_event,effi,process
+29273,Effi Briest,Dazu kam noch,3528,gold_standard,process,process,process,stative_event,effi,process
+29285,Effi Briest,"Damit darf man sich nicht quälen, Effi",3532,gold_standard,non_event,non_event,non_event,non_event,effi,process
+29315,Effi Briest,glaub' ich,3542,gold_standard,stative_event,process,process,process,effi,process
+29351,Effi Briest,der nicht gleich mit den Sachlichkeiten beginnen wollte,3554,gold_standard,stative_event,process,process,process,effi,process
+29354,Effi Briest,was er sagt,3555,gold_standard,non_event,non_event,process,process,effi,non_event
+29390,Effi Briest,daß der Major in Deinem Auftrage kam,3567,gold_standard,process,process,process,process,effi,process
+29417,Effi Briest,wenn er nicht irre,3576,gold_standard,non_event,non_event,non_event,non_event,effi,process
+29447,Effi Briest,reine Germanen,3586,gold_standard,non_event,non_event,non_event,non_event,effi,process
+29471,Effi Briest,die sich mittlerweile mit ihrem rotblonden Wellenhaar auf „Onkel Crampas'“ Schoß gesetzt hatte,3594,gold_standard,process,process,process,process,effi,process
+29483,Effi Briest,ihr fehlte die Nachhaltigkeit,3598,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+29489,Effi Briest,Eine solche Rekapitulation sei eigentlich die Hauptsache,3600,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+29540,Effi Briest,was Ihr mir nicht übel nehmen dürft,3617,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+29543,Effi Briest,die mich nicht recht froh machen können,3618,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+29591,Effi Briest,"aber Effi hatte so wenig Verlangen, in die Vorbereitungen und geplanten Überraschungen einzudringen",3634,gold_standard,stative_event,non_event,non_event,non_event,effi,process
+29657,Effi Briest,suche ich immer zuerst nach Deiner Handschrift,3656,gold_standard,process,process,process,process,effi,process
+29672,Effi Briest,und nahm dann seinen Platz in der Nähe des Steuers,3661,gold_standard,process,process,process,stative_event,effi,process
+29687,Effi Briest,Der Ritt ging wie gewöhnlich durch die Plantage hin,3666,gold_standard,process,process,process,process,effi,process
+29741,Effi Briest,Ich seh' es schon lange,3684,gold_standard,process,process,process,process,effi,process
+29774,Effi Briest,Crampas aber sprach mit immer wachsendem Redefluß weiter,3695,gold_standard,process,process,process,process,effi,process
+29795,Effi Briest,Ich juble,3702,gold_standard,process,process,process,process,effi,process
+29840,Effi Briest,"der, namentlich seitens des alten Güldenklee, 'mal wieder „destruktiver Tendenzen“ beschuldigt worden war",3717,gold_standard,process,process,process,process,effi,process
+29885,Effi Briest,Erst spät nachmittags war Innstetten wieder in seiner Wohnung,3732,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+29918,Effi Briest,Aber ich möchte den sehen,3743,gold_standard,stative_event,process,process,process,effi,non_event
+29999,Effi Briest,und es kann doch,3770,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30002,Effi Briest,daß ich ihr alles verzeihen kann,3771,gold_standard,stative_event,non_event,process,process,effi,process
+30056,Effi Briest,"und beschränkte sich im wesentlichen darauf, für Niemann als Tannhäuser zu schwärmen",3789,gold_standard,process,process,process,process,effi,process
+30068,Effi Briest,"in denen, aller Wahrscheinlichkeit nach, andere nach der Oberförsterei hin eingeladene Gäste saßen",3793,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30083,Effi Briest,Und nun wuchteten sie auch wirklich den Deckel ab,3798,gold_standard,process,process,process,process,effi,process
+30107,Effi Briest,und in der Mitte saß der König,3806,gold_standard,process,process,process,stative_event,effi,process
+30110,Effi Briest,Aber das darf ich doch wohl sagen,3807,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30128,Effi Briest,In unserer Kutsche ist es immer so stickig,3813,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30239,Effi Briest,"und Wüllersdorf, der einzige nun, der ist leider Junggeselle",3850,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30347,Effi Briest,Drei Seidel beruhigen jedesmal,3886,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30431,Effi Briest,"nun, so sei Effi eben Effi und Geert Geert",3914,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30512,Effi Briest,und war um so zärtlicher,3941,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30656,Effi Briest,wo jeder Ministerialrat fort war,3989,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30716,Effi Briest,Salzbrunn gut,4009,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30719,Effi Briest,Briest schwieg,4010,gold_standard,process,non_event,process,process,effi,process
+30740,Effi Briest,dann war es mit einemmale wieder,4017,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30743,Effi Briest,und ehe sich noch der Alte von seinem halben Schreck erholen konnte,4018,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30746,Effi Briest,Nein,4019,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+30779,Effi Briest,und küßte ihre beiden Hände,4030,gold_standard,process,process,process,process,effi,process
+30797,Effi Briest,was halten Sie vom Leben,4036,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30803,Effi Briest,und halb Pfiffici,4038,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30806,Effi Briest,"daß ich mich, mir selbst zum Trotz, in meinem letzten Herzenswinkel zum Verzeihen geneigt fühle",4039,gold_standard,stative_event,process,process,process,effi,process
+30851,Effi Briest,wie er der Sache beikommen solle,4054,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30854,Effi Briest,Ist das unser,4055,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30887,Effi Briest,was man gute Sitte nennt,4066,gold_standard,stative_event,process,process,process,effi,process
+30890,Effi Briest,Schmerzliches,4067,gold_standard,non_event,non_event,non_event,non_event,effi,process
+30923,Effi Briest,bis man fällt,4078,gold_standard,non_event,non_event,process,process,effi,process
+30935,Effi Briest,daß das alles sehr richtig,4082,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30941,Effi Briest,waren Dinge,4084,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+30974,Effi Briest,und wenn meine Frau von Treue spricht,4095,gold_standard,non_event,non_event,process,process,effi,process
+31013,Effi Briest,Statt dessen erging er sich in Mitteilung dessen,4108,gold_standard,process,process,process,process,effi,process
+31022,Effi Briest,Innstetten hätte mehr Sinn dafür,4111,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+31028,Effi Briest,der das Ring'sche Haus noch nicht kannte,4113,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31058,Effi Briest,Lerne Dich daran freuen,4123,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+31073,Effi Briest,aber Knut sei dumm,4128,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+31103,Effi Briest,Ihr Herr Gemahl war freilich schon länger im Dienst,4138,gold_standard,process,process,process,stative_event,effi,process
+31109,Effi Briest,und die Tüte auf offener See begraben,4140,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31112,Effi Briest,und sagte,4141,gold_standard,process,process,process,process,effi,process
+31118,Effi Briest,jener in einem eleganten Büffelrock mit Marderbesatz,4143,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31166,Effi Briest,Es ist komisch,4159,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+31271,Effi Briest,Sidonie nickte,4194,gold_standard,process,process,process,process,effi,process
+31280,Effi Briest,"Nun, das von Vineta",4197,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+31286,Effi Briest,Weil aber Effi seit letztem Winter auch an katarrhalischen Affektionen litt,4199,gold_standard,process,process,process,process,effi,process
+31289,Effi Briest,Aus Passion thut man dergleichen nicht,4200,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+31328,Effi Briest,kommen die Rathenower,4213,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31418,Effi Briest,es muß nur einen Reim auf ‚u‘ haben,4243,gold_standard,non_event,non_event,stative_event,stative_event,effi,non_event
+31439,Effi Briest,"Ich begehe die Thorheit, zwischen Crampas und Gieshübler einen Unterschied zu machen",4250,gold_standard,process,process,process,process,effi,process
+31448,Effi Briest,wo der Chinese lag,4253,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+31472,Effi Briest,wohl möglich,4261,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31487,Effi Briest,so daß das weiße Haar im Winde flatterte,4266,gold_standard,process,process,process,process,effi,process
+31496,Effi Briest,wenn ein paar beim Brüten gestörte Rebhühner dicht neben ihm aus einer Nachbarfurche aufflogen,4269,gold_standard,process,non_event,process,non_event,effi,process
+31502,Effi Briest,Wir leiden hier außerordentlich unter der Hitze,4271,gold_standard,process,process,process,process,effi,process
+31553,Effi Briest,und war bald nach fünf Uhr früh auf der Bahnstation,4288,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+31604,Effi Briest,Am wenigsten war ihr in diesem Augenblicke danach zu Sinn,4305,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31682,Effi Briest,der schon Ritterschaftsrat war,4331,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+31748,Effi Briest,ich weiß nicht,4353,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31772,Effi Briest,weil Vetter Dagobert seiner Kousine die „Insel der Seligen“ zeigen wollte,4361,gold_standard,process,process,process,process,effi,process
+31784,Effi Briest,lachte Effi,4365,gold_standard,process,process,process,process,effi,process
+31799,Effi Briest,Sie können die ganze Welt absuchen,4370,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31805,Effi Briest,Ein schönes Gefühl hatte wieder Platz in ihrem Herzen gefunden,4372,gold_standard,change_of_state,process,process,process,effi,process
+31835,Effi Briest,denn glauben Sie mir,4382,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31847,Effi Briest,Man soll sein Schicksal nicht versuchen,4386,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31862,Effi Briest,Ich war immer eine schwache Christin,4391,gold_standard,stative_event,process,process,stative_event,effi,process
+31865,Effi Briest,und während sie den Brief bei Seite steckte,4392,gold_standard,process,process,process,process,effi,process
+31868,Effi Briest,wenn das so weiter geht,4393,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31898,Effi Briest,des Portiers Lene muß ja jetzt auch aus der Schule wieder da sein,4403,gold_standard,non_event,non_event,non_event,non_event,effi,process
+31904,Effi Briest,darin hatte die Mama recht,4405,gold_standard,stative_event,process,process,process,effi,process
+31919,Effi Briest,"Wenn Effi rasch und elastisch auf die Eltern zutrat, um ihnen einen guten Morgen zu bieten",4410,gold_standard,process,non_event,process,non_event,effi,process
+31982,Effi Briest,Gerade wir,4431,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+31994,Effi Briest,wenn ich Dich so sehe,4435,gold_standard,process,process,process,process,effi,process
+32051,Effi Briest,aber was thut's,4454,gold_standard,non_event,non_event,non_event,non_event,effi,process
+32066,Effi Briest,Von den adligen Familien war niemand da,4459,gold_standard,non_event,non_event,non_event,non_event,effi,process
+32078,Effi Briest,wenn es nicht das beste ist,4463,gold_standard,non_event,non_event,non_event,non_event,effi,process
+32102,Effi Briest,so mußt Du sie jetzt aussprechen,4471,gold_standard,non_event,non_event,non_event,non_event,effi,process
+32147,Effi Briest,das Rollo's Eintreffen in ihr geweckt hatte,4486,gold_standard,process,process,process,process,effi,process
+32240,Effi Briest,wie beispielsweise der Doktor Wichern im Rauhen Hause zu Hamburg gewesen ist,4517,gold_standard,process,process,process,stative_event,effi,process
+32264,Effi Briest,die nach Frankreich gehen,4525,gold_standard,process,process,process,process,effi,process
+32282,Effi Briest,so hatte sich Johanna geäußert,4531,gold_standard,process,process,process,process,effi,process
+32318,Effi Briest,und überdeckte sie mit heißen Küssen,4543,gold_standard,process,process,process,process,effi,process
+32327,Effi Briest,Mutmaßlich,4546,gold_standard,non_event,non_event,non_event,non_event,effi,process
+32357,Effi Briest,Das alles war auch richtig,4556,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+32447,Effi Briest,wie schön das aussieht,4586,gold_standard,stative_event,process,process,process,effi,process
+32462,Effi Briest,ich bin schon lange wieder hier,4591,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+32510,Effi Briest,sagte Effi,4607,gold_standard,process,process,process,process,effi,process
+32609,Effi Briest,was weniger wichtig ist,4640,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+32621,Effi Briest,Annie wurde bei diesem Anblicke denn auch etwas redseliger,4644,gold_standard,change_of_state,process,process,process,effi,process
+32675,Effi Briest,und diese schlichten Worte mit ihrer gewollten oder vielleicht auch nicht gewollten Anklage haben mich wieder vollends aus dem Häuschen gebracht,4662,gold_standard,change_of_state,process,process,process,effi,process
+32699,Effi Briest,Aber es wäre doch wohl gut,4670,gold_standard,non_event,non_event,stative_event,stative_event,effi,non_event
+32741,Effi Briest,Er ist ein Mann der Rücksichtslosigkeiten,4684,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+32783,Effi Briest,es war der Papenhagen'sche,4698,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+32819,Effi Briest,Indessen Kruse hat es so gewollt,4710,gold_standard,process,process,process,process,effi,process
+32828,Effi Briest,"Darf ich Sie bitten gnädigste Frau, mich den Damen vorstellen zu wollen",4713,gold_standard,non_event,non_event,non_event,non_event,effi,process
+32831,Effi Briest,und im selben Augenblicke war es ihr,4714,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+32879,Effi Briest,aber doch ein Sprechen über die sonderbare Fahrt zu zweien vermieden hatte,4730,gold_standard,process,process,process,process,effi,process
+32885,Effi Briest,der übrigens Dagobert hieß,4732,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+32894,Effi Briest,Als er bis an die Thür gegangen war,4735,gold_standard,process,process,process,process,effi,process
+32915,Effi Briest,und in seinem Kopfe begann sich alles zu drehen,4742,gold_standard,process,process,process,stative_event,effi,process
+32930,Effi Briest,Es kam Effi sehr zu paß,4747,gold_standard,stative_event,process,process,process,effi,process
+32951,Effi Briest,Ende nächster Woche,4754,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+32969,Effi Briest,und ärgerte sich blos über das beständige Tuscheln und Geheimthun der Freundinnen,4760,gold_standard,stative_event,process,process,process,effi,process
+33017,Effi Briest,Effi freute sich sehr auf den Aufenthalt in Berlin,4776,gold_standard,process,process,process,process,effi,process
+33035,Effi Briest,Saturn frißt seine Kinder,4782,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33047,Effi Briest,nur poetische Bilder laß bei Seite,4786,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33086,Effi Briest,und sagte dann,4799,gold_standard,process,process,process,process,effi,process
+33119,Effi Briest,Da wird es ein Soog,4810,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+33125,Effi Briest,"O, ganz gut",4812,gold_standard,non_event,non_event,stative_event,stative_event,effi,non_event
+33281,Effi Briest,Er nahm nun den zweiten Brief,4864,gold_standard,process,process,process,process,effi,process
+33287,Effi Briest,und schloß sich dann dem Innstetten'schen an,4866,gold_standard,process,process,process,process,effi,process
+33290,Effi Briest,Das wäre nicht das Schlimmste,4867,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33299,Effi Briest,Dies alles ist sehr wichtig für mich,4870,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+33305,Effi Briest,Von deutlichem Erkennen konnte keine Rede sein,4872,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33350,Effi Briest,Und dann ist es auch schon so sehr lange her,4887,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+33380,Effi Briest,die freilich für den Winter in Sicht standen,4897,gold_standard,stative_event,non_event,stative_event,stative_event,effi,process
+33389,Effi Briest,der gnäd'ge Herr hat es mir eben gesagt,4900,gold_standard,process,process,process,process,effi,process
+33392,Effi Briest,Keine Anfechtungen,4901,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33410,Effi Briest,Und ruft,4907,gold_standard,process,process,process,process,effi,process
+33527,Effi Briest,Da würd' ich denken,4946,gold_standard,non_event,non_event,process,process,effi,non_event
+33563,Effi Briest,Laßt fette Leute um mich sein,4958,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33572,Effi Briest,"Ich quäle Sie nicht länger mit meinem ,muß es sein‘",4961,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33743,Effi Briest,Und nun sage,5018,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33755,Effi Briest,Und dabei stieg sie die vom Garten in den Seitenflügel führende Steintreppe hinauf,5022,gold_standard,process,process,process,process,effi,process
+33761,Effi Briest,Aber doch nicht hier,5024,gold_standard,non_event,non_event,non_event,non_event,effi,process
+33767,Effi Briest,Das war am dritten gewesen,5026,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+33806,Effi Briest,Denn Niemeyer ist doch eigentlich eine Null,5039,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,non_event
+33860,Effi Briest,und Effi klatscht Ihnen Beifall,5057,gold_standard,process,process,process,process,effi,process
+33935,Effi Briest,auf dem die Leinen- und Wäschevorräte beständig wuchsen,5082,gold_standard,process,process,process,process,effi,process
+33965,Effi Briest,sagte Sidonie,5092,gold_standard,process,process,process,process,effi,process
+33989,Effi Briest,Der letzte Badegast ist gestern abgereist,5100,gold_standard,process,process,process,process,effi,process
+34019,Effi Briest,und wäre vielleicht ganz unbeglichen geblieben,5110,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34034,Effi Briest,daß Innstetten ihr mitteilte,5115,gold_standard,process,process,process,process,effi,process
+34103,Effi Briest,Ich bin jetzt fünfundvierzig,5138,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+34124,Effi Briest,Aber das alles kann ich nicht mehr,5145,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34142,Effi Briest,sagte der Hofeknecht,5151,gold_standard,process,process,process,process,effi,process
+34178,Effi Briest,warum nicht,5163,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34211,Effi Briest,Du fährst nun links weiter,5174,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34217,Effi Briest,als wäre jeder mit dabei gewesen,5176,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+34328,Effi Briest,ganz wie ein Märchen,5213,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+34343,Effi Briest,resigniert,5218,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34352,Effi Briest,die aus dem Saal in den Oberstock hinauf führte,5221,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+34355,Effi Briest,"Und dann, Johanna, noch eins",5222,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+34358,Effi Briest,oder ob einem derlei Dinge zur halben oder auch wohl zur ganzen Lebensgewohnheit werden,5223,gold_standard,non_event,non_event,process,process,effi,process
+34394,Effi Briest,"Nun, Dagober t",5235,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34424,Effi Briest,so hat man eigentlich keine ruhige Stunde mehr,5245,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34436,Effi Briest,sagte Effi,5249,gold_standard,process,process,process,process,effi,process
+34439,Effi Briest,fand sich auch,5250,gold_standard,process,non_event,process,non_event,effi,process
+34457,Effi Briest,und hat ein natürlich menschliches Recht,5256,gold_standard,non_event,non_event,stative_event,stative_event,effi,non_event
+34613,Effi Briest,daß ich jeden Tag von dem Eisenwasser trinke,5308,gold_standard,process,process,process,process,effi,process
+34625,Effi Briest,Und da ich nun 'mal von alten Zeiten und auch von Innstetten gesprochen habe,5312,gold_standard,process,process,process,process,effi,process
+34694,Effi Briest,es verschiebt die Situation,5335,gold_standard,process,process,process,process,effi,process
+34754,Effi Briest,Ich soll es auf die Kur schieben,5355,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+34811,Effi Briest,klang es jetzt leis an ihr Ohr,5374,gold_standard,process,process,process,process,effi,process
+34865,Effi Briest,es waren dieselben Gedanken wie zwei Tage zuvor,5392,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+34883,Effi Briest,daß sie so sprachen,5398,gold_standard,process,process,process,process,effi,process
+34904,Effi Briest,und um seinen Besuch gebeten habe,5405,gold_standard,process,process,process,process,effi,process
+34907,Effi Briest,Hafenpolizei,5406,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34922,Effi Briest,Schuld ist nicht an Ort und Stunde gebunden,5411,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34928,Effi Briest,Und wenn man sich dann so unter hat,5413,gold_standard,non_event,non_event,non_event,non_event,effi,process
+34952,Effi Briest,Aber Du sagtest doch,5421,gold_standard,process,process,process,process,effi,non_event
+34985,Effi Briest,aber Lene ist schon hin,5432,gold_standard,process,process,process,stative_event,effi,process
+35021,Effi Briest,und wollte sich befreien,5444,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+35081,Effi Briest,mit denen Innstetten's vorzugsweise verkehrten,5464,gold_standard,process,process,process,process,effi,process
+35093,Effi Briest,Man sang alle Strophen durch,5468,gold_standard,process,process,process,process,effi,process
+35177,Effi Briest,daß er so oft drüben war,5496,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+35216,Effi Briest,aber dabei blieb es,5509,gold_standard,stative_event,process,process,process,effi,process
+35267,Effi Briest,was einen großen Eindruck auf die Mama machte,5526,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+35276,Effi Briest,Und unser Leben wird von Stund an ein anderes,5529,gold_standard,process,process,process,stative_event,effi,process
+35279,Effi Briest,und Sie wissen doch,5530,gold_standard,stative_event,non_event,non_event,non_event,effi,process
+35306,Effi Briest,Sie ging in der Regel allein,5539,gold_standard,process,process,process,process,effi,process
+35327,Effi Briest,die mitunter Anstoß gab,5546,gold_standard,process,process,process,process,effi,non_event
+35360,Effi Briest,und es soll sogar eine heilige Afra gegeben haben,5557,gold_standard,non_event,non_event,non_event,non_event,effi,process
+35372,Effi Briest,und weiß recht gut,5561,gold_standard,stative_event,process,process,process,effi,process
+35384,Effi Briest,Ich werde Innstetten davon erzählen,5565,gold_standard,non_event,non_event,process,process,effi,process
+35480,Effi Briest,Effi war wie mit Blut übergossen,5597,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+35573,Effi Briest,Solche Abende wurden nicht bloß geplant,5628,gold_standard,process,process,process,process,effi,process
+35621,Effi Briest,und jedes Wort unterliegt Ihrer Kontrolle,5644,gold_standard,non_event,non_event,non_event,non_event,effi,process
+35633,Effi Briest,sah alles anders an,5648,gold_standard,process,process,process,process,effi,process
+35681,Effi Briest,und ohne alles Säumen die Führung des Zuges in die Hand nehmen werde,5664,gold_standard,non_event,non_event,non_event,non_event,effi,process
+35693,Effi Briest,und Begegnungen bei den benachbarten adligen Familien konnten immer nur sehr vereinzelt und sehr flüchtige sein,5668,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+35741,Effi Briest,Während das Gespräch noch so ging,5684,gold_standard,process,process,process,process,effi,process
+35750,Effi Briest,"Und dagegen zu verstoßen, geht nicht",5687,gold_standard,non_event,non_event,non_event,non_event,effi,process
+35881,Effi Briest,"Kruse, das eine Glas das lassen Sie stehen",5731,gold_standard,non_event,non_event,non_event,non_event,effi,process
+35890,Effi Briest,aber schaffte doch die Verlegenheit nicht aus der Welt,5734,gold_standard,non_event,non_event,process,non_event,effi,process
+35956,Effi Briest,so ziemlich um dieselbe Zeit,5756,gold_standard,non_event,non_event,process,non_event,effi,process
+35998,Effi Briest,Ich finde da verschiedene Stammgäste,5770,gold_standard,process,process,process,process,effi,process
+36055,Effi Briest,Warum kommt er so früh,5789,gold_standard,non_event,non_event,non_event,non_event,effi,process
+36070,Effi Briest,"Wilke brachte das Frühstück, und die Post",5794,gold_standard,process,process,process,process,effi,process
+36091,Effi Briest,"Ja, Roswitha, mit Ihrem ewigen ,so lange her",5801,gold_standard,non_event,non_event,non_event,non_event,effi,process
+36094,Effi Briest,und die Briefe die sahen ja schon ganz gelb aus,5802,gold_standard,stative_event,non_event,stative_event,stative_event,effi,process
+36160,Effi Briest,Er nickte mit einem Anfluge von Schelmerei,5824,gold_standard,process,process,process,process,effi,process
+36190,Effi Briest,"und jetzt, in hartem Gegensatz dazu, war er froh",5834,gold_standard,stative_event,non_event,stative_event,stative_event,effi,process
+36199,Effi Briest,Effi war wenig erfreut über diese Begleitung,5837,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+36250,Effi Briest,die paarmal,5854,gold_standard,non_event,non_event,process,process,effi,process
+36274,Effi Briest,und auf dem Flur ein kleiner Haifisch und ein Krokodil,5862,gold_standard,non_event,non_event,non_event,non_event,effi,process
+36298,Effi Briest,"Roswitha, ich gehe nun also die Chaussee hinunter und dann rechts an den Platz mit dem Karussell",5870,gold_standard,process,process,process,process,effi,process
+36367,Effi Briest,"Ja, meine gnädigste Frau, Gott sieht ins Herz",5893,gold_standard,non_event,non_event,process,non_event,effi,process
+36376,Effi Briest,"Sagen Sie mir's, Freund",5896,gold_standard,non_event,non_event,non_event,non_event,effi,process
+36391,Effi Briest,"Innstetten war ernsthaft gewillt, auf das stille Leben ein gesellschaftlich angeregteres folgen zu lassen, um seinet- und noch mehr um Effi's willen",5901,gold_standard,stative_event,process,process,process,effi,process
+36460,Effi Briest,"Nein, sie konnte sich nicht tadeln, auf seinen Ton eingegangen zu sein",5924,gold_standard,non_event,non_event,non_event,non_event,effi,process
+36583,Effi Briest,vor allem aber,5965,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+36634,Effi Briest,"Gegen Ende der Tafel nahm der alte Ritterschaftsrat noch einmal das Wort, um in einer zweiten Ansprache das allgemeine Familien-Du zu proponieren",5982,gold_standard,process,process,process,process,effi,process
+36664,Effi Briest,Zurechtweisende Worte,5992,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+36676,Effi Briest,und das Ende war,5996,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+36727,Effi Briest,"Zudem war sie wirklich müde, vielleicht von dem Spaziergang im Walde, vielleicht auch von dem oberförsterlichen Punsch",6013,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+36742,Effi Briest,"Dieser Alonzo, dieser Preciosa-Spanier",6018,gold_standard,non_event,non_event,process,process,effi,process
+36748,Effi Briest,"mehrere Zeitungen, zwei Friseuranzeigen und zuletzt auch einen großen eingeschriebenen Brief an Frau Baronin von Innstetten, geb. von Briest",6020,gold_standard,non_event,non_event,non_event,non_event,effi,process
+36766,Effi Briest,der jeden Tag Ministerial-Direktor oder dergleichen werden kann,6026,gold_standard,non_event,non_event,stative_event,stative_event,effi,process
+36772,Effi Briest,"die hab' ich kennen gelernt, in Karlsbad, vor vier Jahren",6028,gold_standard,process,process,process,process,effi,process
+36820,Effi Briest,"und überließ die Bezeugung von Unmut und Ärger ihrer Mutter, der Frau Pastorin",6044,gold_standard,stative_event,stative_event,stative_event,stative_event,effi,process
+36928,Effi Briest,"Ach, liebe Effi",6080,gold_standard,non_event,non_event,non_event,non_event,effi,process
+36931,Effi Briest,Richtig,6081,gold_standard,non_event,non_event,process,process,effi,process
+36970,Effi Briest,auch dann noch,6094,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37003,Effi Briest,"Mehr kann ich für Sie nicht thun, lieber Innstetten",6105,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37006,Effi Briest,"Damals als Innstetten's Brief kam, ein Blitz aus heiterem Himmel",6106,gold_standard,process,process,process,process,effi,process
+37009,Effi Briest,"ja, wahrhaftig, jetzt hab' ich es",6107,gold_standard,stative_event,non_event,non_event,non_event,effi,process
+37081,Effi Briest,"Ach, Luise",6131,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37084,Effi Briest,"Aber es kam mir zu plötzlich, zu stark",6132,gold_standard,process,process,process,stative_event,effi,process
+37096,Effi Briest,das heißt,6136,gold_standard,stative_event,non_event,non_event,non_event,effi,process
+37177,Effi Briest,"Ach, meine liebe Effi",6163,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37183,Effi Briest,Weißt Du noch,6165,gold_standard,non_event,process,process,process,effi,process
+37192,Effi Briest,Aber sie kamen doch seltener und schwächer,6168,gold_standard,process,process,process,stative_event,effi,process
+37219,Effi Briest,Sie stand auf,6177,gold_standard,process,process,process,process,effi,process
+37249,Effi Briest,"Nein, es ist eigentlich kurz",6187,gold_standard,stative_event,non_event,non_event,non_event,effi,non_event
+37255,Effi Briest,begleitete diesen Schlag aber mit einem so gnädigen Blick,6189,gold_standard,process,process,process,process,effi,process
+37276,Effi Briest,"Ja, Mama",6196,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37288,Effi Briest,und den,6200,gold_standard,non_event,non_event,process,process,effi,process
+37318,Effi Briest,"Ja, Luise",6210,gold_standard,non_event,non_event,non_event,non_event,effi,non_event
+37324,Effi Briest,"und gleich danach überschritt Ritterschaftsrat von Briest, ein wohl konservierter Fünfziger von ausgesprochener Bonhommie, die Gartensalonschwelle — mit ihm Baron Innstetten, schlank, brünett und von militärischer Haltung",6212,gold_standard,process,process,process,process,effi,process
+37360,Effi Briest,und ein Förster hat nicht solche Weinkühler und solch' Silberzeug,6224,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37387,Effi Briest,"W. Keithstraße 1c, zwei Treppen hoch",6233,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37390,Effi Briest,und um eines Glückes willen mag ich nicht Blut an den Händen haben,6234,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37396,Effi Briest,"aber weit, weit weg, wie auf einem andern Stern",6236,gold_standard,non_event,non_event,non_event,non_event,effi,process
+37472,Effi Briest,"Ja, die liebenswürdigste Frau das ist doch die Frau von Innstetten‘",6261,gold_standard,non_event,non_event,non_event,non_event,effi,process
+2093,Der blonde Eckbert,Wenn die Seele erst einmal zum Argwohn gespannt ist,2,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+2126,Der blonde Eckbert,und man setzte sich wieder um den Kamin,13,gold_standard,process,process,process,process,eckbert,process
+2135,Der blonde Eckbert,der ihr nur mit seinem gewöhnlichen Liede Antwort gab,16,gold_standard,process,process,process,process,eckbert,process
+2156,Der blonde Eckbert,"Um sich zu zerstreuen, begab er sich zuweilen nach der nächsten großen Stadt",23,gold_standard,process,process,process,process,eckbert,process
+2186,Der blonde Eckbert,wo er Gesellschaften und Feste besuchte,33,gold_standard,process,process,process,process,eckbert,process
+2207,Der blonde Eckbert,es war Walther,40,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2252,Der blonde Eckbert,Waldeinsamkeit Mich wieder freut,55,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2273,Der blonde Eckbert,ich setzte mich nieder,62,gold_standard,process,process,process,process,eckbert,process
+2381,Der blonde Eckbert,und ich mochte ohngefähr zwölf Jahr alt sein,98,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+2441,Der blonde Eckbert,und endlich hörte es ganz auf,118,gold_standard,process,process,process,process,eckbert,process
+2477,Der blonde Eckbert,in allen Gesellschaften trafen sie sich,130,gold_standard,process,process,process,process,eckbert,process
+2480,Der blonde Eckbert,Walther ging den Vorschlag ein,131,gold_standard,process,process,process,process,eckbert,process
+2492,Der blonde Eckbert,die Freundschaft Walthers hatte ihn so manches Jahr hindurch beglückt,135,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2576,Der blonde Eckbert,der auch er am meisten zugetan war,163,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2606,Der blonde Eckbert,daß ich eine so ganz unnütze Last des Hauswesens sei,173,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2612,Der blonde Eckbert,denn ich glaubte immer,175,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2615,Der blonde Eckbert,und gab mir Brot und etwas Wein,176,gold_standard,process,process,process,process,eckbert,process
+2660,Der blonde Eckbert,Meine Neugier war außerordentlich gespannt,191,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2693,Der blonde Eckbert,und war von niemand abhängig,202,gold_standard,stative_event,non_event,stative_event,stative_event,eckbert,process
+2699,Der blonde Eckbert,Nun brach die Nacht herein,204,gold_standard,process,process,process,process,eckbert,process
+2750,Der blonde Eckbert,Sie ließ mir meine Nahrung zurück,221,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2768,Der blonde Eckbert,in denen sich nirgend ein Ausweg entdecken ließ,227,gold_standard,non_event,non_event,non_event,process,eckbert,process
+2774,Der blonde Eckbert,wenn ich es beschreiben soll,229,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+2795,Der blonde Eckbert,wenn ich allein war,236,gold_standard,stative_event,process,stative_event,stative_event,eckbert,process
+2840,Der blonde Eckbert,"daß es unrecht sei, Euch etwas zu verhehlen",251,gold_standard,stative_event,non_event,stative_event,stative_event,eckbert,process
+2849,Der blonde Eckbert,er glaubte sich verraten,254,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2852,Der blonde Eckbert,als wenn Waldhorn und Schalmeie ganz in der Ferne durcheinanderspielen,255,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+2894,Der blonde Eckbert,Ein gewaltiges Entsetzen befiel mich,269,gold_standard,change_of_state,process,stative_event,stative_event,eckbert,process
+2945,Der blonde Eckbert,daß ich zu sterben wünschte,286,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+2951,Der blonde Eckbert,aber indem flog der Bolzen ab,288,gold_standard,process,process,process,process,eckbert,process
+2975,Der blonde Eckbert,Eckbert war alsdann heiter und aufgeräumt,296,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3029,Der blonde Eckbert,was sie damit hatte sagen wollen,314,gold_standard,stative_event,non_event,stative_event,stative_event,eckbert,process
+3155,Der blonde Eckbert,Wenn ich mich so vergessen hatte,356,gold_standard,change_of_state,non_event,non_event,non_event,eckbert,process
+3167,Der blonde Eckbert,bald sprach sie mit dem Vogel,360,gold_standard,process,process,process,process,eckbert,process
+3200,Der blonde Eckbert,mein Vater würde mich noch wieder einholen,371,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3263,Der blonde Eckbert,als würde ihm froh und leicht sein,392,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3278,Der blonde Eckbert,ich konnte nichts in der Wirtschaft helfen,397,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3299,Der blonde Eckbert,da diese aber doch nichts fruchteten,404,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3302,Der blonde Eckbert,"welche Sehnsucht ich empfand, nur eines Men schen ansichtig zu werden",405,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3335,Der blonde Eckbert,und eröffnete die Tür unsrer kleinen Hütte,416,gold_standard,process,process,process,process,eckbert,process
+3389,Der blonde Eckbert,an jenem Abend sagte Walther beim Abschiede plötzlich zu mir,434,gold_standard,process,process,process,process,eckbert,process
+3413,Der blonde Eckbert,sie schlief in der Stube,442,gold_standard,process,process,process,process,eckbert,process
+3437,Der blonde Eckbert,Ich kann mir Euch recht vorstellen,450,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3458,Der blonde Eckbert,alles war von mir und meiner Gesellschaft hergenommen,457,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3464,Der blonde Eckbert,denn ihr Gesicht war in einer ewigen Bewegung,459,gold_standard,process,process,process,process,eckbert,process
+3509,Der blonde Eckbert,der die Worte sang,474,gold_standard,process,process,process,process,eckbert,process
+3518,Der blonde Eckbert,Ich war ganz trostlos,477,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3569,Der blonde Eckbert,ich raffle mich auf,494,gold_standard,process,process,process,process,eckbert,process
+3572,Der blonde Eckbert,wenn ich gefragt wurde,495,gold_standard,process,process,process,process,eckbert,process
+3578,Der blonde Eckbert,"und ging unter Tränen, unter abgebrochenen Seufzern den ganzen Tag hindurch",497,gold_standard,process,process,process,process,eckbert,process
+3581,Der blonde Eckbert,damit er um so mehr unser Freund werde,498,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3689,Der blonde Eckbert,warum ich so beängstigt war,534,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3692,Der blonde Eckbert,als mir ein fremder Mensch so zu meinen Erinnerungen half,535,gold_standard,process,process,process,process,eckbert,process
+3737,Der blonde Eckbert,er sah mich bittend an,550,gold_standard,process,process,process,process,eckbert,process
+3758,Der blonde Eckbert,"und er keines Gedankens, keiner Erinnerung mächtig",557,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3782,Der blonde Eckbert,Hier wohnt kein Neid,565,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3785,Der blonde Eckbert,denn es war gerade zur schönsten Jahrszeit,566,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3842,Der blonde Eckbert,Die Dämmerung war schon eingebrochen,585,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3869,Der blonde Eckbert,und in den Felsentälern hallte meine Stimme auf eine schreckliche Art zurück,594,gold_standard,process,process,stative_event,process,eckbert,process
+3908,Der blonde Eckbert,Als ich aufstand,607,gold_standard,process,process,process,process,eckbert,process
+3917,Der blonde Eckbert,So war ich ungefähr acht Jahr alt geworden,610,gold_standard,process,process,change_of_state,process,eckbert,process
+3920,Der blonde Eckbert,und war niemals in den Fehden seiner Nachbarn verwickelt,611,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3923,Der blonde Eckbert,Dieser wohnte eigentlich in Franken,612,gold_standard,process,process,stative_event,process,eckbert,process
+3926,Der blonde Eckbert,die Nacht sah schwarz zu den Fenstern herein,613,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+3950,Der blonde Eckbert,hielt sich aber oft über ein halbes Jahr in der Nähe von Eckberts Burg auf,621,gold_standard,process,process,process,process,eckbert,process
+3956,Der blonde Eckbert,Aber dennoch konnte er sich nicht widerstehn,623,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+3971,Der blonde Eckbert,und ging nach der entgegengesetzten Seite,628,gold_standard,process,process,process,process,eckbert,process
+3992,Der blonde Eckbert,Endlich traf er auf einen alten Bauer,635,gold_standard,process,process,process,process,eckbert,process
+4049,Der blonde Eckbert,denn alsdann war ich selbst die Gebieterin im Hause,654,gold_standard,stative_event,process,stative_event,stative_event,eckbert,process
+4070,Der blonde Eckbert,steckte die Hand hinein,661,gold_standard,process,process,process,process,eckbert,process
+4097,Der blonde Eckbert,und es ward nachher in meiner Einsamkeit eine Quelle von unendlichem Vergnügen,670,gold_standard,process,process,stative_event,process,eckbert,process
+4100,Der blonde Eckbert,war Bertha schon gestorben,671,gold_standard,change_of_state,change_of_state,change_of_state,change_of_state,eckbert,process
+4178,Der blonde Eckbert,aber bald erkannt ich mich,697,gold_standard,process,process,process,process,eckbert,process
+4193,Der blonde Eckbert,wenn ich plötzlich reich würde,702,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+4196,Der blonde Eckbert,konnte ich ordentlich betrübt werden,703,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+4280,Der blonde Eckbert,war,731,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+4307,Der blonde Eckbert,daß er nur wenig mit ihm spreche,740,gold_standard,process,process,process,process,eckbert,process
+4322,Der blonde Eckbert,ich schöpfte mit der Hand einen Trunk aus dem Bache,745,gold_standard,process,process,process,process,eckbert,process
+4355,Der blonde Eckbert,sie schienen unzertrennlich,756,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+4382,Der blonde Eckbert,sie konnten sich nicht mit mir freuen,765,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+4445,Der blonde Eckbert,er behandelte mich daher oft ziemlich grausam,786,gold_standard,process,process,process,process,eckbert,process
+4448,Der blonde Eckbert,der reine Himmel sah aus wie ein aufgeschlossenes Paradies,787,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+4499,Der blonde Eckbert,er schwieg,804,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+4565,Der blonde Eckbert,ich wünschte kaum noch zu leben,826,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+4589,Der blonde Eckbert,als ich endlich wirklich die Grenzen der öden Felsen erreichte,834,gold_standard,process,process,process,process,eckbert,process
+4610,Der blonde Eckbert,"ich kann mir Euch recht vorstellen, mit dem seltsamen Vogel",841,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+4637,Der blonde Eckbert,Vier Jahre hatte ich so mit der Alten gelebt,850,gold_standard,process,process,process,process,eckbert,process
+4649,Der blonde Eckbert,mein Geist und meine Augen schwärmten nur zwischen den goldnen Wolken,854,gold_standard,process,process,process,process,eckbert,process
+4732,Der blonde Eckbert,Ach einzge Freud Waldeinsamkeit,882,gold_standard,non_event,non_event,non_event,non_event,eckbert,process
+4753,Der blonde Eckbert,einige Becher standen auf einem Wandschranke,889,gold_standard,stative_event,stative_event,stative_event,stative_event,eckbert,process
+4780,Der blonde Eckbert,und blieb nun länger aus,898,gold_standard,process,process,process,process,eckbert,process
+4801,Der blonde Eckbert,er sah noch immer hin,905,gold_standard,process,process,process,process,eckbert,process
+4835,Die Judenbuche,und die Fragen waren mitunter ziemlich schlau gestellt,5,gold_standard,process,process,stative_event,process,judenbuche,process
+4847,Die Judenbuche,der Hund hatte unterdessen auf eine auffallende Weise umhergestöbert,9,gold_standard,process,process,process,process,judenbuche,process
+4889,Die Judenbuche,aß auf dem Schlosse,23,gold_standard,process,process,process,process,judenbuche,process
+4970,Die Judenbuche,Die zweite Strophe begann,50,gold_standard,process,process,process,process,judenbuche,process
+5006,Die Judenbuche,und man sah mehr Betrunkene,62,gold_standard,process,process,stative_event,process,judenbuche,process
+5024,Die Judenbuche,Es hat keine sonderliche Eile,68,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5030,Die Judenbuche,Aber Friedrich trat vor,70,gold_standard,process,process,process,process,judenbuche,process
+5045,Die Judenbuche,So war denn auch am Nachmittage keine Scheibe an seinem Hause mehr ganz,75,gold_standard,non_event,non_event,stative_event,non_event,judenbuche,process
+5093,Die Judenbuche,und man meinte sogar,91,gold_standard,process,process,process,process,judenbuche,process
+5105,Die Judenbuche,da Friedrich immer mehr auf sein Äußeres verwandte,95,gold_standard,process,process,process,process,judenbuche,process
+5117,Die Judenbuche,"und sich endlich, trotz allem Locken, im Walde verlaufen",99,gold_standard,process,process,process,process,judenbuche,process
+5144,Die Judenbuche,Aber wenn ein altes Haus brennt,108,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5147,Die Judenbuche,murmelte er,109,gold_standard,process,process,process,process,judenbuche,process
+5171,Die Judenbuche,die von ihrem Manne übel behandelt wird,117,gold_standard,non_event,stative_event,stative_event,stative_event,judenbuche,process
+5192,Die Judenbuche,Fragt jedes Kind auf der Straße,124,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5240,Die Judenbuche,Sie kommen immer zu spät,140,gold_standard,process,process,stative_event,process,judenbuche,process
+5261,Die Judenbuche,"Eine schöne, lange Zeit war verflossen, achtundzwanzig Jahre, fast die Hälfte eines Menschenlebens",147,gold_standard,process,process,stative_event,process,judenbuche,process
+5291,Die Judenbuche,deshalb wurden die Maßregeln dagegen auf eine bisher unerhörte Weise gesteigert,157,gold_standard,process,non_event,non_event,non_event,judenbuche,process
+5303,Die Judenbuche,den man in starkem Verdacht der Verbindung mit den Holzfrevlern hatte,161,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+5306,Die Judenbuche,Das Haus der Witwe ward nie leer von Jammernden und Ratenden,162,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5309,Die Judenbuche,und schwieg eine Weile in tiefer Erschütterung,163,gold_standard,process,process,process,process,judenbuche,process
+5408,Die Judenbuche,Die Mutter richtete sich auf,196,gold_standard,process,process,process,process,judenbuche,process
+5432,Die Judenbuche,die Mutter war ihm ganz unheimlich geworden mit den schwarzen Bändern und den verstörten Zügen,204,gold_standard,change_of_state,process,change_of_state,change_of_state,judenbuche,process
+5477,Die Judenbuche,"Friedrich, was war das",219,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5525,Die Judenbuche,der alle Scheunen mit Korn und alle Keller mit Wein füllte,235,gold_standard,process,process,stative_event,process,judenbuche,process
+5624,Die Judenbuche,Seltsam war es,268,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+5627,Die Judenbuche,Hülsmeyers behalten dich wohl noch die Nacht über,269,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5648,Die Judenbuche,Herr ich kann auch noch wohl etwas tun,276,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5798,Die Judenbuche,Totenbleich kam er auf dem Schlosse an,326,gold_standard,process,process,process,process,judenbuche,process
+5825,Die Judenbuche,So kam er unter den Train,335,gold_standard,process,process,stative_event,process,judenbuche,process
+5849,Die Judenbuche,und ihm gelegentlichen Spott zuzog,343,gold_standard,process,process,process,process,judenbuche,process
+5861,Die Judenbuche,als sie zurückkam,347,gold_standard,process,process,process,process,judenbuche,process
+5903,Die Judenbuche,wenn es recht geheim zugehen soll,361,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+5912,Die Judenbuche,und man wunderte sich beinahe,364,gold_standard,process,process,process,process,judenbuche,process
+5945,Die Judenbuche,und schmetterte auf das Pflaster des Hofes,375,gold_standard,process,process,process,process,judenbuche,process
+5969,Die Judenbuche,seine Würde war verletzt,383,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+5990,Die Judenbuche,mir auch,390,gold_standard,non_event,non_event,stative_event,non_event,judenbuche,process
+6029,Die Judenbuche,Wenn Ihr an ihn denkt,403,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6032,Die Judenbuche,Vier Jahre waren verflossen,404,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+6074,Die Judenbuche,"dann zwei Leichenhemden mit schwarzen Bändern, das eine für einen Mann, das andere für eine Frau gemacht",418,gold_standard,non_event,non_event,stative_event,non_event,judenbuche,process
+6140,Die Judenbuche,daß sie nicht zu den Blaukitteln gehörten,440,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6146,Die Judenbuche,Ein Blutfleck ward sichtbar,442,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+6215,Die Judenbuche,Die Kühe sind schon zu Hause,465,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+6230,Die Judenbuche,und dehnte sich,470,gold_standard,process,process,process,process,judenbuche,process
+6290,Die Judenbuche,ob man ihn wiederfinden würde,490,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6386,Die Judenbuche,Schande,522,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6392,Die Judenbuche,Mehr tiefsinnig als einfältig,524,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6416,Die Judenbuche,sein Hund sprang unterdessen umher,532,gold_standard,process,process,process,process,judenbuche,process
+6431,Die Judenbuche,Ich bringe Euch Geld,537,gold_standard,process,process,process,process,judenbuche,process
+6440,Die Judenbuche,ohne daß Margreth ein anderes Lebenszeichen von sich gegeben hätte,540,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6449,Die Judenbuche,den ihm die gnädige Frau aus dem alten Jagdkleide des Herrn hatte machen lassen,543,gold_standard,process,non_event,non_event,non_event,judenbuche,process
+6488,Die Judenbuche,Der Gutsherr öffnete sie,556,gold_standard,process,process,process,process,judenbuche,process
+6491,Die Judenbuche,Die Juden der Umgegend hatten großen Anteil gezeigt,557,gold_standard,process,process,process,process,judenbuche,process
+6554,Die Judenbuche,das um so mehr anerkannt wurde,578,gold_standard,process,non_event,non_event,non_event,judenbuche,process
+6569,Die Judenbuche,Mergels Gewissen war schmutzig genug auch ohne diesen Flecken,583,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+6572,Die Judenbuche,"der, von Hause zu Hause schwellend, sich über das ganze Dorf zog",584,gold_standard,process,process,stative_event,process,judenbuche,process
+6602,Die Judenbuche,und sucht vor allem in den Gräben,594,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6605,Die Judenbuche,"wenn ich mehr von der Geschichte weiß, als der Türpfosten da",595,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6608,Die Judenbuche,Nun,596,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6620,Die Judenbuche,Wart,600,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6740,Die Judenbuche,ihn hatte man nicht gewollt,640,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6746,Die Judenbuche,"würde den Ausdruck einer ungeheuren, doch mehr phantastischen als furchtsamen Spannung darin wahrgenommen haben",642,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6749,Die Judenbuche,Der Friedrich sah so blaß aus wie ein Tuch,643,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+6782,Die Judenbuche,und sah Margreth eilends Tür und Fenster schließen,654,gold_standard,process,process,process,process,judenbuche,process
+6800,Die Judenbuche,ich ließ halten,660,gold_standard,process,non_event,non_event,non_event,judenbuche,process
+6899,Die Judenbuche,"er war einige Male nahe daran, zu fallen",693,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+6905,Die Judenbuche,der Wald sei gefällt,695,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+6920,Die Judenbuche,Eine Spur schien Licht geben wollen,700,gold_standard,stative_event,non_event,non_event,non_event,judenbuche,process
+6962,Die Judenbuche,Um Gottes willen,714,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+6968,Die Judenbuche,sie sei tot,716,gold_standard,stative_event,non_event,stative_event,non_event,judenbuche,process
+6992,Die Judenbuche,sagte er dann mit entschlossenem Tone,724,gold_standard,process,process,process,process,judenbuche,process
+7013,Die Judenbuche,Er ging ja noch heute morgen ganz gesund hier vorüber mit der Flinte auf dem Rücken,731,gold_standard,process,process,process,process,judenbuche,process
+7031,Die Judenbuche,sagte der Gutsherr,737,gold_standard,process,process,process,process,judenbuche,process
+7073,Die Judenbuche,die Vögel begannen leise zu zwitschern,751,gold_standard,process,process,process,process,judenbuche,process
+7076,Die Judenbuche,dessen knotigem Ende er die Gestalt eines ungeschlachten Tieres zu geben versuchte,752,gold_standard,process,process,process,process,judenbuche,process
+7103,Die Judenbuche,oder stießen den Delinquenten vorwärts,761,gold_standard,process,process,process,process,judenbuche,process
+7142,Die Judenbuche,und will dich holen,774,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7163,Die Judenbuche,Du wirst dich doch nicht fürchten,781,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7199,Die Judenbuche,es seien die Pilze,793,gold_standard,non_event,non_event,stative_event,non_event,judenbuche,process
+7205,Die Judenbuche,er betete leise mit,795,gold_standard,process,process,process,process,judenbuche,process
+7220,Die Judenbuche,wenn wir nur nicht den Steinbrüchen zu nahe kommen,800,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7310,Die Judenbuche,daß sie beides ohne Grund war,830,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+7337,Die Judenbuche,und mehr seid ihr auch nicht wert,839,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7340,Die Judenbuche,Brandis wandte sich zu seinen Gefährten,840,gold_standard,process,process,process,process,judenbuche,process
+7373,Die Judenbuche,"und allmählich wurden sieben bis acht Männer sichtbar, alle in ähnlicher Kleidung, Weidmesser im Gürtel und die gespannten Gewehre in der Hand",851,gold_standard,process,process,process,process,judenbuche,process
+7379,Die Judenbuche,der nach Art der meisten rauhen Menschen leicht bereute,853,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+7385,Die Judenbuche,sagte Friedrich dann,855,gold_standard,process,process,process,process,judenbuche,process
+7403,Die Judenbuche,sagte der Baron,861,gold_standard,process,process,process,process,judenbuche,process
+7421,Die Judenbuche,Das ist des Ohms Simon Schweinehirt,867,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+7424,Die Judenbuche,Simon blieb einen Augenblick stehen,868,gold_standard,process,process,process,process,judenbuche,process
+7436,Die Judenbuche,die er nicht gerichtlich belangen durfte,872,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7496,Die Judenbuche,sagte er,892,gold_standard,process,process,process,process,judenbuche,process
+7517,Die Judenbuche,die Klinke ist zerbrochen,899,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+7733,Die Judenbuche,besser ein paar Schritte umsonst,971,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7748,Die Judenbuche,Was glaubt man nicht gern,976,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7760,Die Judenbuche,wenn der alles hielte,980,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7763,Die Judenbuche,Freilich hatten Unglücksfälle manches hiervon herbeigeführt,981,gold_standard,process,process,process,process,judenbuche,process
+7781,Die Judenbuche,Der Erfolg zeigte leider,987,gold_standard,process,process,stative_event,process,judenbuche,process
+7796,Die Judenbuche,Sein Hund lag in einiger Entfernung nah bei den Kühen,992,gold_standard,process,process,stative_event,process,judenbuche,process
+7802,Die Judenbuche,"fünf Groschen lagen darin, sauber in Papier gewickelt, und vier silberne Westenknöpfe",994,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+7835,Die Judenbuche,Ich hätte nicht gedacht,1005,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7877,Die Judenbuche,Du mußt mir das alles noch ausführlicher erzählen,1019,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7883,Die Judenbuche,fort,1021,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7898,Die Judenbuche,Friedrich achtete nicht darauf,1026,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+7940,Die Judenbuche,antwortete sie,1040,gold_standard,process,process,process,process,judenbuche,process
+7988,Die Judenbuche,vielleicht einmal nach Jahren seine Knochen in einem trockenen Graben,1056,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8006,Die Judenbuche,du hättest dich im Brederholz verirrt,1062,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8087,Die Judenbuche,Vierzehn Tage später kehrte der junge Brandis morgens von einer Besichtigung seines Reviers durch das Brederholz heim,1089,gold_standard,process,process,process,process,judenbuche,process
+8147,Die Judenbuche,Das mannigfache Geräusch und Getöse im Hause kam ihm wunderlich vor,1109,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+8156,Die Judenbuche,Friedrich sah auf,1112,gold_standard,process,process,process,process,judenbuche,process
+8162,Die Judenbuche,und wurde bei dieser Gelegenheit jämmerlich geprügelt,1114,gold_standard,process,process,process,process,judenbuche,process
+8168,Die Judenbuche,"und kehrten dann ebenso ernst und feierlich zurück, durch das Dorf B. bis in das Zellerfeld",1116,gold_standard,process,process,process,process,judenbuche,process
+8186,Die Judenbuche,man mußte an Irrlichter auf Kirchhöfen denken,1122,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8189,Die Judenbuche,"und ging ihrem Sohne entgegen, scheinbar, eine träge Kuh anzutreiben, im Grunde aber, ihm einige rasche, halbdrohende Worte zuzuraunen",1123,gold_standard,process,process,process,process,judenbuche,process
+8249,Die Judenbuche,und hatte nur einen Versuch zu möglicher Entdeckung durch Überraschung machen wollen,1143,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+8324,Die Judenbuche,"Das Dorf B. galt für die hochmütigste, schlauste und kühnste Gemeinde des ganzen Fürstentums",1168,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+8363,Die Judenbuche,und Friedrich machte Sätze vor den Augen seiner Herrschaft,1181,gold_standard,process,process,process,process,judenbuche,process
+8411,Die Judenbuche,"und da er gewandter in Worten war, als Friedrich",1197,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+8414,Die Judenbuche,Margreth ließ sich geduldig auseinandersetzen,1198,gold_standard,process,non_event,non_event,non_event,judenbuche,process
+8435,Die Judenbuche,So war denn auch seine Bewerbung um ein recht hübsches und wohlhabendes Mädchen ihm nicht erschwert,1205,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8471,Die Judenbuche,So,1217,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8501,Die Judenbuche,aber sein Glanz fing an zu ermatten,1227,gold_standard,process,process,stative_event,process,judenbuche,process
+8513,Die Judenbuche,daß der Racker auf der Stelle krepierte,1231,gold_standard,non_event,non_event,stative_event,non_event,judenbuche,process
+8522,Die Judenbuche,Ein leises Picken im Gebüsche,1234,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8528,Die Judenbuche,"Sie sollte einem verworrenen Haushalt vorstehen, unter den Augen eines mürrischen alten Mannes",1236,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8534,Die Judenbuche,Man mußte sich mit ihren negativen Zeugnissen begnügen,1238,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8546,Die Judenbuche,er hat Arbeit für dich,1242,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+8585,Die Judenbuche,Fritzchen willst du jetzt auch fromm sein,1255,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8663,Die Judenbuche,und nicht wieder fortging,1281,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8735,Die Judenbuche,und den Eingang einer engen Talschlucht wie mit einem Goldbande schloß,1305,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+8756,Die Judenbuche,sie hatten keine Spur gefunden,1312,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8801,Die Judenbuche,Und du betest mit,1327,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8804,Die Judenbuche,"Es war um das Fest der heiligen drei Könige, eine harte, stürmische Winternacht",1328,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+8810,Die Judenbuche,"aber er gewöhnte sich, die innere Schande der äußern vorzuziehen",1330,gold_standard,process,process,stative_event,process,judenbuche,process
+8837,Die Judenbuche,das der Wind jagt,1339,gold_standard,process,process,stative_event,process,judenbuche,process
+8843,Die Judenbuche,Gott,1341,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8897,Die Judenbuche,aber geschwind den Jäger gerufen und Försters Wilhelm,1359,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8936,Die Judenbuche,und durch Unglauben dies wenige verlieren soll,1372,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+8966,Die Judenbuche,Herr von S. fuhr zurück,1382,gold_standard,process,process,process,process,judenbuche,process
+8981,Die Judenbuche,"und verließ das Zimmer, um mit Herrn Kapp die gerichtliche Leichenschau vorzunehmen",1387,gold_standard,process,process,process,process,judenbuche,process
+9005,Die Judenbuche,Friedrich stand beklemmt und zweifelnd,1395,gold_standard,process,process,stative_event,process,judenbuche,process
+9029,Die Judenbuche,Herr von S. nahm sie mit zur Durchsicht,1403,gold_standard,process,process,process,process,judenbuche,process
+9032,Die Judenbuche,Jedes Ding hat seine Zeit,1404,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9065,Die Judenbuche,was ihm begegnet ist,1415,gold_standard,non_event,non_event,non_event,non_event,judenbuche,non_event
+9071,Die Judenbuche,Gegen zehn Uhr schürte sie die Asche am Herde zusammen,1417,gold_standard,process,process,process,process,judenbuche,process
+9101,Die Judenbuche,Ohne Beichte und Absolution,1427,gold_standard,non_event,non_event,non_event,non_event,judenbuche,non_event
+9134,Die Judenbuche,seht in die Steinbrüche,1438,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9182,Die Judenbuche,die junge Frau hatte ihrem Manne zugetrunken,1454,gold_standard,process,process,process,process,judenbuche,process
+9185,Die Judenbuche,hörst du nicht,1455,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9269,Die Judenbuche,Im Dorfe schlug es halb zwölf,1483,gold_standard,process,process,process,process,judenbuche,process
+9350,Die Judenbuche,Du kennst mich,1510,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+9353,Die Judenbuche,und schleppte sich äußerst mühsam durch den Schnee,1511,gold_standard,process,process,stative_event,process,judenbuche,process
+9371,Die Judenbuche,Laß doch,1517,gold_standard,non_event,non_event,non_event,non_event,judenbuche,non_event
+9380,Die Judenbuche,Er war totenbleich,1520,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+9386,Die Judenbuche,Nun folgte der Auftritt mit Friedrich,1522,gold_standard,process,process,process,process,judenbuche,process
+9398,Die Judenbuche,laßt uns heimgehen,1526,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9416,Die Judenbuche,"Am nächsten Sonntage stand Friedrich sehr früh auf, um zur Beichte zu gehen",1532,gold_standard,process,process,process,process,judenbuche,process
+9452,Die Judenbuche,sie waren von nun an wie verschwunden,1544,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+9464,Die Judenbuche,keuchte Friedrich,1548,gold_standard,process,process,process,process,judenbuche,process
+9473,Die Judenbuche,"Was hast du da, Bello",1551,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9482,Die Judenbuche,Ich wollte,1554,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+9491,Die Judenbuche,als er seinen Sitz in der Gerichtsstube einnahm,1557,gold_standard,process,process,process,process,judenbuche,process
+9503,Die Judenbuche,Ein unwillkürlicher Seufzer entfuhr ihm,1561,gold_standard,process,process,process,process,judenbuche,process
+9536,Die Judenbuche,während seine Mutter darbte,1572,gold_standard,process,process,stative_event,process,judenbuche,process
+9575,Die Judenbuche,Da bewegte sich von der Breder Höhe herab eine Gestalt langsam gegen das Dorf,1585,gold_standard,process,process,stative_event,process,judenbuche,process
+9587,Die Judenbuche,das ist das lockere Brett im Giebel,1589,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+9620,Die Judenbuche,Friedrich richtete sich auf,1600,gold_standard,process,process,process,process,judenbuche,process
+9626,Die Judenbuche,er war nicht da,1602,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9647,Die Judenbuche,der durch die Zweige auf ihren Stamm fiel,1609,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+9698,Die Judenbuche,die Hirtenknaben hörten zuweilen in abgebrochenen Tönen ganz deutlich dazwischen sein,1626,gold_standard,process,process,process,process,judenbuche,process
+9707,Die Judenbuche,und trat hinaus,1629,gold_standard,process,process,process,process,judenbuche,process
+9761,Die Judenbuche,Du mußt aber kommen,1647,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9809,Die Judenbuche,geh,1663,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9905,Die Judenbuche,Laß ruhn den Stein,1695,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9938,Die Judenbuche,"und allmählich anfing, es schwer zu verdauen",1706,gold_standard,change_of_state,process,change_of_state,change_of_state,judenbuche,process
+9944,Die Judenbuche,"Hülsmeyer ist ein ordentlicher, angesessener Mann",1708,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+9965,Die Judenbuche,und jetzt bin ich allein,1715,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+9971,Die Judenbuche,Auf der Tenne,1717,gold_standard,non_event,non_event,stative_event,non_event,judenbuche,process
+9974,Die Judenbuche,Und schau mal an,1718,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+9977,Die Judenbuche,über sein Gesicht fuhr ein Blitz,1719,gold_standard,process,process,stative_event,process,judenbuche,process
+9983,Die Judenbuche,"zu Hause schien ihm, ganz im Widerspiel mit seinem sonstigen Rufe, jede anhaltende Beschäftigung lästig",1721,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10088,Die Judenbuche,aus denen jedoch nichts zu bringen war,1756,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10100,Die Judenbuche,drei Tage hält's ein Mensch wohl ohne Nahrung aus,1760,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10139,Die Judenbuche,Mitternacht war nahe,1773,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10163,Die Judenbuche,er schien zu schaudern,1781,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10217,Die Judenbuche,Friedrich mußte von andern Knaben vieles darüber hören,1799,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10226,Die Judenbuche,Sahst du wohl,1802,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10259,Die Judenbuche,der Franz Ebel hatte auch eine schöne Uhr,1813,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+10304,Die Judenbuche,und lag aus Furcht ganz still,1828,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10307,Die Judenbuche,was der Magister sagt,1829,gold_standard,non_event,process,stative_event,process,judenbuche,process
+10412,Die Judenbuche,und obgleich späterhin noch mancher Holzfrevler erwischt wurde,1864,gold_standard,process,process,process,process,judenbuche,process
+10415,Die Judenbuche,flüsterte sie kaum hörbar,1865,gold_standard,process,process,process,process,judenbuche,process
+10427,Die Judenbuche,sprang dann mit einem Satze auf und wie besessen ins Gestrüpp hinein,1869,gold_standard,process,process,process,process,judenbuche,process
+10433,Die Judenbuche,"Dies war die Angabe des Knechtes, von der Frau nur im allgemeinen unterstützt",1871,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10445,Die Judenbuche,sagte sie,1875,gold_standard,process,process,process,process,judenbuche,process
+10466,Die Judenbuche,"oder willst du unartig sein und lügen, oder saufen und stehlen",1882,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10508,Die Judenbuche,Das Verhör währte ziemlich lange,1896,gold_standard,process,process,stative_event,process,judenbuche,process
+10535,Die Judenbuche,der als erfahrener Leitbock den Zug mit gleich stolzem Bewußtsein anführte,1905,gold_standard,process,process,process,process,judenbuche,process
+10562,Die Judenbuche,Der Schein spielte auf seinen Zügen,1914,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10589,Die Judenbuche,"Fritzchen, komm her",1923,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10601,Die Judenbuche,Um diese Zeit wurden die schlummernden Gesetze doch einigermaßen aufgerüttelt durch eine Bande von Holzfrevlern,1927,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10679,Die Judenbuche,"so trug die Persönlichkeit der Braut noch dazu bei, die Verwunderung zu erhöhen",1953,gold_standard,process,process,process,process,judenbuche,process
+10688,Die Judenbuche,Was sagen Sie dazu,1956,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10694,Die Judenbuche,Johannes heißt er,1958,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10733,Die Judenbuche,Herr von S. war in großer Unruhe,1971,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10763,Die Judenbuche,Die Leiche ward auf dem Schindanger verscharrt,1981,gold_standard,process,process,process,process,judenbuche,process
+10784,Die Judenbuche,Die Kühle zog so angenehm durch seine Glieder,1988,gold_standard,process,process,stative_event,process,judenbuche,process
+10802,Die Judenbuche,er schien der Trostmittel immer bedürftiger,1994,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+10808,Die Judenbuche,antwortete eine andere Stimme,1996,gold_standard,process,process,process,process,judenbuche,process
+10853,Die Judenbuche,Einen Gruß von Meister Semmler,2011,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10898,Die Judenbuche,sagte er dann,2026,gold_standard,process,process,process,process,judenbuche,process
+10904,Die Judenbuche,Margreth legte das Gesicht an die Mauer,2028,gold_standard,process,process,stative_event,process,judenbuche,process
+10931,Die Judenbuche,An den Scheiben flogen Blätter und Zweige her,2037,gold_standard,process,process,stative_event,process,judenbuche,process
+10937,Die Judenbuche,so will ich ewig nicht selig werden,2039,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+10976,Die Judenbuche,lachte er,2052,gold_standard,process,process,process,process,judenbuche,process
+10982,Die Judenbuche,Doch ging alles über Erwarten gut,2054,gold_standard,process,process,stative_event,process,judenbuche,process
+11042,Die Judenbuche,bedenk,2074,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+11138,Die Judenbuche,Simon schien nachdenkend,2106,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+11144,Die Judenbuche,ein unheimlicher Geselle,2108,gold_standard,stative_event,process,stative_event,process,judenbuche,process
+11215,Die Judenbuche,Wart du Unrast,2132,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+11242,Die Judenbuche,"Beim ersten Morgengrau kehrte der Zug ebenso schweigend heim, die Gesichter glühend wie Erz, hier und dort einer mit verbundenem Kopf",2141,gold_standard,process,process,process,process,judenbuche,process
+11251,Die Judenbuche,Nein,2144,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+11254,Die Judenbuche,solche,2145,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+11317,Die Judenbuche,Verfluchter Junge,2166,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+11332,Die Judenbuche,"das unvergessen In junge Brust die zähen Wurzeln trieb, Des Vorurteils geheimen Seelendieb",2171,gold_standard,process,non_event,non_event,non_event,judenbuche,process
+11365,Die Judenbuche,In der Bande mußten sehr gewandte Spione sein,2182,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+11380,Die Judenbuche,"So stand ich, in Kot und Regen, ohne mich zu rühren",2187,gold_standard,process,process,process,process,judenbuche,process
+11428,Die Judenbuche,"die Stube war gedrängt voll von Bauern, teils neugierigen, teils solchen",2203,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+11431,Die Judenbuche,So,2204,gold_standard,non_event,non_event,non_event,non_event,judenbuche,non_event
+11461,Die Judenbuche,Laß mich in Ruh',2214,gold_standard,non_event,non_event,non_event,non_event,judenbuche,process
+11491,Die Judenbuche,"da sie den jungen Menschen so ganz ohne ihr Zutun sich entwickeln sah, sogar ohne ihren Rat",2224,gold_standard,process,process,stative_event,process,judenbuche,process
+11530,Die Judenbuche,Friedrich war wie vernichtet fortgegangen,2237,gold_standard,process,process,stative_event,process,judenbuche,process
+11545,Die Judenbuche,Ohm Simon redete selten von ihm,2242,gold_standard,process,process,process,process,judenbuche,process
+11656,Die Judenbuche,wobei Friedrich für einen seiner besten Arbeiter und überall als seine rechte Hand galt,2279,gold_standard,stative_event,stative_event,stative_event,stative_event,judenbuche,process
+11708,Die Judenbuche,Er hörte sie weinen,2296,gold_standard,process,process,process,process,judenbuche,process
+2,Das Erdbeben in Chili,"als ihr schon, auf Befehl des Erzbischofs, der geschärfteste Prozeß gemacht ward",1,gold_standard,process,process,process,process,erdbeben,process
+50,Das Erdbeben in Chili,Als sie erwachten,17,gold_standard,change_of_state,process,process,change_of_state,erdbeben,process
+53,Das Erdbeben in Chili,"daß er, bei dieser Stimmung der Gemüter und dem Umsturz aller Verhältnisse, seinen Entschluß, sich nach Europa einzuschiffen, aufgebe",18,gold_standard,process,process,process,process,erdbeben,process
+71,Das Erdbeben in Chili,mehrere Hände ließen Don Fernando los,24,gold_standard,process,process,process,process,erdbeben,process
+176,Das Erdbeben in Chili,einmal,59,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+182,Das Erdbeben in Chili,doch da dieser über das Unrecht kläglich schrie,61,gold_standard,process,process,process,process,erdbeben,process
+269,Das Erdbeben in Chili,welch eine unglückliche Ahndung in ihr sei,90,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+344,Das Erdbeben in Chili,Eine geheime Bestellung entrüstete ihn dergestalt,115,gold_standard,change_of_state,process,process,change_of_state,erdbeben,process
+422,Das Erdbeben in Chili,drückte sich die Tränen aus den Augen,141,gold_standard,process,process,process,process,erdbeben,process
+434,Das Erdbeben in Chili,"daß seine Untätigkeit bei diesem Unglück, obschon durch mehrere Umstände gerechtfertigt, ihn reue",145,gold_standard,stative_event,process,process,process,erdbeben,process
+461,Das Erdbeben in Chili,in welchem ihr das Urteil gesprochen worden war,154,gold_standard,process,process,process,process,erdbeben,process
+470,Das Erdbeben in Chili,und die Stadt hinter sich versunken sah,157,gold_standard,process,process,process,process,erdbeben,process
+491,Das Erdbeben in Chili,und daß man sich der Empfindung alsdann mit desto größerer Heiterkeit und Ruhe überlassen könnte,164,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+545,Das Erdbeben in Chili,"gehn Sie, Don Fernando",182,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+563,Das Erdbeben in Chili,und sich dem allgemeinen Zuge anschließen solle,188,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+596,Das Erdbeben in Chili,weil niemand kam,199,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+626,Das Erdbeben in Chili,der sich seinem Gemüt eingeprägt hatte,209,gold_standard,stative_event,process,process,process,erdbeben,process
+662,Das Erdbeben in Chili,Jeronimo Rugera war starr vor Entsetzen,221,gold_standard,stative_event,stative_event,stative_event,stative_event,erdbeben,process
+674,Das Erdbeben in Chili,wenn dieser sie nicht gehalten hätte,225,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+680,Das Erdbeben in Chili,indessen sich ein weiter Kreis des Entsetzens um sie bildete,227,gold_standard,process,process,stative_event,process,erdbeben,process
+695,Das Erdbeben in Chili,wenn auch jetzt die Eichen entwurzelt werden,232,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+698,Das Erdbeben in Chili,"daß in demselben Augenblicke der kleine Juan, durch den Tumult erschreckt, von Josephens Brust weg Don Fernando in die Arme strebte",233,gold_standard,process,process,process,process,erdbeben,process
+710,Das Erdbeben in Chili,es wäre gut,237,gold_standard,stative_event,stative_event,stative_event,stative_event,erdbeben,process
+722,Das Erdbeben in Chili,und betete mit unendlicher Inbrunst zu ihr,241,gold_standard,process,process,process,process,erdbeben,process
+737,Das Erdbeben in Chili,Er übernachtete auch bei Don Alonzo,246,gold_standard,process,process,process,process,erdbeben,process
+758,Das Erdbeben in Chili,und,253,gold_standard,non_event,non_event,non_event,non_event,erdbeben,non_event
+851,Das Erdbeben in Chili,was ihm entronnen war,284,gold_standard,stative_event,stative_event,stative_event,stative_event,erdbeben,process
+866,Das Erdbeben in Chili,sobald die Erderschütterungen aufgehört haben würden,289,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+878,Das Erdbeben in Chili,die sich bei der Gesellschaft eingefunden hatten,293,gold_standard,process,process,process,process,erdbeben,process
+893,Das Erdbeben in Chili,"als plötzlich der größte Teil der Stadt, mit einem Gekrache versank",298,gold_standard,change_of_state,process,change_of_state,change_of_state,erdbeben,process
+896,Das Erdbeben in Chili,Das Volk brach schon aus allen Gegenden auf,299,gold_standard,process,process,process,process,erdbeben,process
+908,Das Erdbeben in Chili,An dem nächsten Scheidewege stand sie still,303,gold_standard,process,process,process,process,erdbeben,process
+947,Das Erdbeben in Chili,wer kennt den Jeronimo Rugera,316,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+953,Das Erdbeben in Chili,steinigt sie,318,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+980,Das Erdbeben in Chili,"und nur der, seinem langsamen Fall begegnende, Fall des gegenüberstehenden Gebäudes verhinderte, durch eine zufällige Wölbung, die gänzliche Zubodenstreckung desselben",327,gold_standard,process,process,process,process,erdbeben,process
+989,Das Erdbeben in Chili,so war der Schmerz in jeder Menschenbrust mit so viel süßer Lust vermischt,330,gold_standard,stative_event,stative_event,stative_event,stative_event,erdbeben,process
+1043,Das Erdbeben in Chili,den seine jammervolle Seele suchte,348,gold_standard,stative_event,process,process,process,erdbeben,process
+1064,Das Erdbeben in Chili,"wenn derselbe nicht, durch eine Wendung, dem wütenden Schlag entwichen wäre",355,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1229,Das Erdbeben in Chili,Eben stand er an einem Wandpfeiler,410,gold_standard,process,process,process,process,erdbeben,process
+1238,Das Erdbeben in Chili,die unter ihm brechen wollten,413,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1268,Das Erdbeben in Chili,welche das junge Mädchen wegen ihres sonst untadelhaften Betragens liebgewonnen hatte,423,gold_standard,process,process,process,process,erdbeben,process
+1298,Das Erdbeben in Chili,Der Boden wankte unter seinen Füßen,433,gold_standard,process,process,process,process,erdbeben,process
+1346,Das Erdbeben in Chili,was ihn und sie hierhergeführt haben konnte,449,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1361,Das Erdbeben in Chili,Und mehrere der Umstehenden wiederholten,454,gold_standard,process,process,process,process,erdbeben,process
+1373,Das Erdbeben in Chili,Sie hatte noch wenig Schritte getan,458,gold_standard,process,process,process,process,erdbeben,process
+1397,Das Erdbeben in Chili,und da er selbst an ihrer Vollendung nicht zweifeln konnte,466,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1421,Das Erdbeben in Chili,"und floh, ganz von Schrecken erfüllt, den teuern Knaben dem Verderben zu entreißen",474,gold_standard,process,process,process,process,erdbeben,process
+1427,Das Erdbeben in Chili,"und fand ihn hier, diesen Geliebten, im Tale",476,gold_standard,process,process,process,process,erdbeben,process
+1445,Das Erdbeben in Chili,und Verzweiflung bemächtigte sich seiner Seele,482,gold_standard,stative_event,process,process,process,erdbeben,process
+1520,Das Erdbeben in Chili,als ob das allgemeine Unglück alles zu einer Familie gemacht hätte,507,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1529,Das Erdbeben in Chili,der inzwischen auch in ein Gefängnis gesetzt worden war,510,gold_standard,process,process,process,process,erdbeben,process
+1583,Das Erdbeben in Chili,Warum belogen sie uns,528,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1607,Das Erdbeben in Chili,sein Gebet fing ihn zu reuen an,536,gold_standard,stative_event,process,process,process,erdbeben,process
+1613,Das Erdbeben in Chili,antwortete der Schuster,538,gold_standard,process,process,process,process,erdbeben,process
+1616,Das Erdbeben in Chili,und das Gewühl der Menschen anwuchs,539,gold_standard,process,process,process,process,erdbeben,process
+1622,Das Erdbeben in Chili,"als ob die Gemüter, seit dem fürchterlichen Schlage alle versöhnt wären",541,gold_standard,stative_event,non_event,stative_event,non_event,erdbeben,process
+1634,Das Erdbeben in Chili,er ist Jeronimo Rugera,545,gold_standard,stative_event,stative_event,stative_event,stative_event,erdbeben,process
+1664,Das Erdbeben in Chili,und,555,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1709,Das Erdbeben in Chili,"Auch Don Pedro, sein Schwiegervater nickte ihr liebreich mit dem Haupte zu",570,gold_standard,process,process,process,process,erdbeben,process
+1769,Das Erdbeben in Chili,Josephe äußerte,590,gold_standard,process,process,process,process,erdbeben,process
+1808,Das Erdbeben in Chili,und eine unermeßliche Menschenmenge wogte darin,603,gold_standard,process,process,process,process,erdbeben,process
+1814,Das Erdbeben in Chili,was Leben atmete,605,gold_standard,process,process,process,process,erdbeben,process
+1820,Das Erdbeben in Chili,welcher unschuldig ist,607,gold_standard,stative_event,stative_event,stative_event,stative_event,erdbeben,process
+1826,Das Erdbeben in Chili,worauf wir die Kirche verlassen,609,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+1832,Das Erdbeben in Chili,Er sagte ihr,611,gold_standard,process,process,process,process,erdbeben,process
+1838,Das Erdbeben in Chili,Josephe war ein wenig verwirrt,613,gold_standard,stative_event,stative_event,stative_event,stative_event,erdbeben,process
+1847,Das Erdbeben in Chili,eine dritte,616,gold_standard,process,process,process,process,erdbeben,process
+1865,Das Erdbeben in Chili,"Don Henrico Asteron , einer der reichsten Edelleute der Stadt, hatte ihn ungefähr ein Jahr zuvor aus seinem Hause entfernt",622,gold_standard,process,process,process,process,erdbeben,process
+1889,Das Erdbeben in Chili,als der Chorherr bei dieser Gelegenheit umständlich des Frevels erwähnte,630,gold_standard,process,process,process,process,erdbeben,process
+1907,Das Erdbeben in Chili,"Überall, längs der Talquelle, hatten sich, im Schimmer des Mondscheins, Menschen niedergelassen",636,gold_standard,process,process,process,process,erdbeben,process
+1964,Das Erdbeben in Chili,der sich seiner Sache immer günstig gezeigt,655,gold_standard,process,process,process,process,erdbeben,process
+1997,Das Erdbeben in Chili,auf allen Wegen begegnete er ihnen,666,gold_standard,process,process,process,process,erdbeben,process
+2021,Das Erdbeben in Chili,"daß er ihn gespalten hätte, den fanatischen Mordknecht",674,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+2030,Das Erdbeben in Chili,er begriff nicht,677,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+2056,Das Erdbeben in Chili,"Sie schweigen, Donna",686,gold_standard,non_event,non_event,non_event,non_event,erdbeben,process
+2068,Das Erdbeben in Chili,Darauf ganz mit ihrem Blute besprützt,690,gold_standard,non_event,non_event,process,non_event,erdbeben,process
+11750,Die Verwandlung,Gregor,11,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+11867,Die Verwandlung,Als sie dann allein waren,50,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+11906,Die Verwandlung,vor welcher die Bedienerin noch am meisten Respekt hatte,63,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+11948,Die Verwandlung,welche zuerst zurückkehrte,77,gold_standard,process,process,process,process,verwandlung,process
+11975,Die Verwandlung,Das will ich meinen,86,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+12008,Die Verwandlung,Wie sich diese Zimmerherren nähren,97,gold_standard,process,process,process,process,verwandlung,process
+12062,Die Verwandlung,und während der Schlafrock nutzlos am Kleiderhaken hing,115,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+12086,Die Verwandlung,so hätte noch keineswegs die Mutter für sie eintreten müssen,123,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+12089,Die Verwandlung,Herr Prokurist,124,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+12113,Die Verwandlung,Einmal am frühen Morgen war Gregor derartig erbittert,132,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+12128,Die Verwandlung,als es an der Wohnungstür läutete,137,gold_standard,process,process,process,process,verwandlung,process
+12158,Die Verwandlung,und suchte sie mit ausgebreiteten Armen in ihr Zimmer zu drängen und gleichzeitig mit seinem Körper ihnen den Ausblick auf Gregor zu nehmen,147,gold_standard,process,process,process,process,verwandlung,process
+12170,Die Verwandlung,in jedem Stockwerk in einer bestimmten Biegung des Treppenhauses verschwanden,151,gold_standard,process,process,process,process,verwandlung,process
+12179,Die Verwandlung,Öfters fragte die Schwester den Vater,154,gold_standard,process,process,process,process,verwandlung,process
+12215,Die Verwandlung,trotzdem er schon fast schlummerte,166,gold_standard,process,process,process,process,verwandlung,process
+12278,Die Verwandlung,Das ist jemand aus dem Geschäft,187,gold_standard,stative_event,non_event,stative_event,non_event,verwandlung,process
+12317,Die Verwandlung,Wir müssen es loszuwerden suchen,200,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+12326,Die Verwandlung,wenn er sich mit Laubsägearbeiten beschäftigt,203,gold_standard,process,process,process,process,verwandlung,process
+12329,Die Verwandlung,Aber zum Unglück war es gerade die Mutter,204,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+12332,Die Verwandlung,liebkosten ihn,205,gold_standard,process,process,process,process,verwandlung,process
+12374,Die Verwandlung,als sie schon jedesmal den Sessel wieder genau zum Fenster hinschob,219,gold_standard,process,process,process,process,verwandlung,process
+12383,Die Verwandlung,"Während des Schreibens kam die Bedienerin herein, um zu sagen",222,gold_standard,process,process,process,process,verwandlung,process
+12413,Die Verwandlung,Manchmal wachte der Vater auf,232,gold_standard,change_of_state,change_of_state,change_of_state,change_of_state,verwandlung,process
+12458,Die Verwandlung,"denn statt selbst dem Prokuristen nachzulaufen oder wenigstens Gregor in der Verfolgung nicht zu hindern, packte er mit der Rechten den Stock des Prokuristen",247,gold_standard,process,process,process,process,verwandlung,process
+12482,Die Verwandlung,erschrak sie so sehr,255,gold_standard,process,process,process,process,verwandlung,process
+12485,Die Verwandlung,Die Schwester suchte freilich die Peinlichkeit des Ganzen möglichst zu verwischen,256,gold_standard,process,process,process,process,verwandlung,process
+12557,Die Verwandlung,Und warum weinte sie denn,280,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+12671,Die Verwandlung,und nun war leicht festzustellen,318,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+12695,Die Verwandlung,rief die Schwester mit erhobener Faust und eindringlichen Blicken,326,gold_standard,process,process,process,process,verwandlung,process
+12698,Die Verwandlung,daß er den Überschwung auf dem Fußboden vollzog,327,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+12725,Die Verwandlung,"und dachte nicht im geringsten daran, seine Familie zu verlassen",336,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+12740,Die Verwandlung,blieb die Wohnzimmertür an manchen Abenden geschlossen,341,gold_standard,stative_event,process,process,stative_event,verwandlung,process
+12776,Die Verwandlung,dann war es endlich still,353,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+12881,Die Verwandlung,wie ich dachte,388,gold_standard,process,process,process,process,verwandlung,process
+12917,Die Verwandlung,und rieb ihn an dem Teppich vor Ärger und Schmerz,400,gold_standard,process,process,process,process,verwandlung,process
+12941,Die Verwandlung,"Seine Meinung darüber war womöglich noch entschiedener, als die seiner Schwester",408,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+12950,Die Verwandlung,Ich habe also den Schlosser nicht gebraucht,411,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+12953,Die Verwandlung,das erkennen wir an,412,gold_standard,process,process,process,process,verwandlung,non_event
+13013,Die Verwandlung,und am Teppich gescheuert hätte,432,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+13049,Die Verwandlung,"Man hatte sich eben daran gewöhnt, sowohl die Familie, als auch Gregor",444,gold_standard,stative_event,process,stative_event,process,verwandlung,process
+13058,Die Verwandlung,die Schwester aber flüsterte,447,gold_standard,process,process,process,process,verwandlung,process
+13064,Die Verwandlung,daß sich hinter ihm nichts verändert hatte,449,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13088,Die Verwandlung,und hinausgelehnt drückte sie ihr Gesicht weit außerhalb des Fensters in ihre Hände,457,gold_standard,process,process,process,process,verwandlung,process
+13118,Die Verwandlung,dessen nur allzu häufigen Anblick er früher verflucht hatte,467,gold_standard,process,process,process,process,verwandlung,process
+13127,Die Verwandlung,Anna,470,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13163,Die Verwandlung,Ins Geschäft,482,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13175,Die Verwandlung,daß das Leintuch vorne ein wenig sich bewegte,486,gold_standard,process,process,process,process,verwandlung,process
+13178,Die Verwandlung,links dagegen die Schwester anschrie,487,gold_standard,process,process,process,process,verwandlung,process
+13196,Die Verwandlung,"Mutter, Mutter",493,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13217,Die Verwandlung,die aber alle zu dem Schlusse führten,500,gold_standard,process,process,process,process,verwandlung,process
+13253,Die Verwandlung,aber auch zwischen den Mahlzeiten sprach man über das gleiche Thema,512,gold_standard,process,process,process,process,verwandlung,process
+13256,Die Verwandlung,als unbedingt nötig war,513,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+13268,Die Verwandlung,und sah zu ihr hinauf,517,gold_standard,process,process,process,process,verwandlung,process
+13337,Die Verwandlung,mehr war es nicht,540,gold_standard,non_event,non_event,stative_event,non_event,verwandlung,process
+13343,Die Verwandlung,"und Gregor sah oft ganze Abende lang auf dieses über und über fleckige, mit seinen stets geputzte Goldknöpfen leuchtende Kleid",542,gold_standard,process,process,change_of_state,process,verwandlung,process
+13346,Die Verwandlung,und beschädigte sich selbst bei einem so großen Falle nicht,543,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13355,Die Verwandlung,die sie hatte,546,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+13406,Die Verwandlung,rief Gregor außer sich,563,gold_standard,process,process,process,process,verwandlung,process
+13427,Die Verwandlung,Die Absicht Gretes war für Gregor klar,570,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+13496,Die Verwandlung,aber beim Vater verfing das nicht,593,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13514,Die Verwandlung,bald verstummte,599,gold_standard,process,process,process,process,verwandlung,process
+13523,Die Verwandlung,als gäbe es kein Hindernis,602,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13547,Die Verwandlung,Kaum war das geschehen,610,gold_standard,process,process,process,process,verwandlung,process
+13568,Die Verwandlung,Nur die Schwester war Gregor doch noch nahe geblieben,617,gold_standard,stative_event,process,stative_event,process,verwandlung,process
+13580,Die Verwandlung,daran zweifelte er nicht im geringsten,621,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13601,Die Verwandlung,Und es war ihnen wie eine Bestätigung ihrer neuen Träume und guten Absichten,628,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+13607,Die Verwandlung,als ob wir durch die Entfernung der Möbel zeigten,630,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13649,Die Verwandlung,"denn die Schwester hatte sie entkleidet, um ihr in der Ohnmacht Atemfreiheit zu verschaffen",644,gold_standard,process,process,process,process,verwandlung,process
+13697,Die Verwandlung,Die Schwester zuckte nur die Achseln zum Zeichen der Ratlosigkeit,660,gold_standard,process,process,process,process,verwandlung,process
+13706,Die Verwandlung,warum du nicht mit dem Frühzug weggefahren bist,663,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13721,Die Verwandlung,Gregor war nun von der Mutter abgeschlossen,668,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+13736,Die Verwandlung,und er mußte auf seinen zwei Beinreihen regelrecht hinken,673,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+13793,Die Verwandlung,kriechen konnte er aber auf den paar Quadratmetern des Fußbodens auch nicht viel,692,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+13820,Die Verwandlung,warf sich gegen die Tür,701,gold_standard,process,process,process,process,verwandlung,process
+13838,Die Verwandlung,während Grete im Nebenzimmer den Kasten umfangen hielt,707,gold_standard,process,process,process,process,verwandlung,process
+13844,Die Verwandlung,sagte der mittlere der Herren etwas bestürzt,709,gold_standard,process,process,process,process,verwandlung,process
+13847,Die Verwandlung,rief es,710,gold_standard,process,process,process,process,verwandlung,process
+13997,Die Verwandlung,"schob sich auf dem Rücken langsam näher zum Bettpfosten, um den Kopf besser heben zu können",760,gold_standard,process,process,process,process,verwandlung,process
+14018,Die Verwandlung,wenn er sich müde in das feuchte Bettzeug hatte werfen müssen,767,gold_standard,process,process,process,process,verwandlung,process
+14036,Die Verwandlung,daß Sie mir wenigstens zu einem kleinen Teil recht geben,773,gold_standard,non_event,process,non_event,process,verwandlung,process
+14069,Die Verwandlung,stockte,784,gold_standard,process,non_event,process,non_event,verwandlung,process
+14078,Die Verwandlung,die wohl unverkennbar seine frühere war,787,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+14093,Die Verwandlung,daß der Sessel beim Fenster stand,792,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+14120,Die Verwandlung,"und standen dann, die Hände in den Taschen ihrer etwas abgenützten Röckchen, in dem nun schon ganz hellen Zimmer um Gregors Leiche herum",801,gold_standard,process,process,process,process,verwandlung,process
+14141,Die Verwandlung,aber er mußte bis zum Mittag warten,808,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+14159,Die Verwandlung,man hatte sie vergessen,814,gold_standard,process,non_event,process,non_event,verwandlung,process
+14168,Die Verwandlung,"lief aber, im Widerspruch dazu, sinnlos zurück",817,gold_standard,process,process,process,process,verwandlung,process
+14240,Die Verwandlung,Schmutzstreifen zogen sich die Wände entlang,841,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+14249,Die Verwandlung,Dann gehen wir also,844,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+14276,Die Verwandlung,Das Ehepaar Samsa saß im Ehebett aufrecht da,853,gold_standard,process,process,process,process,verwandlung,process
+14282,Die Verwandlung,drehte sich wild um,855,gold_standard,process,process,process,process,verwandlung,process
+14288,Die Verwandlung,er hängt drin im Zimmer,857,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+14357,Die Verwandlung,wenn der Vater stehen blieb,880,gold_standard,process,process,process,process,verwandlung,process
+14402,Die Verwandlung,"und ihn umarmend, in gänzlicher Vereinigung mit ihm die Hände an des Vaters Hinterkopf um Schonung von Gregors Leben bat",895,gold_standard,process,process,process,process,verwandlung,process
+14450,Die Verwandlung,während die Mutter den Vater ins Schlafzimmer zu schleppen suchte,911,gold_standard,process,process,process,process,verwandlung,process
+14486,Die Verwandlung,Aber als er wieder nach gleicher Mühe aufseufzend so dalag wie früher,923,gold_standard,process,process,process,process,verwandlung,process
+14537,Die Verwandlung,er liege absichtlich so unbeweglich da,940,gold_standard,process,process,process,process,verwandlung,process
+14624,Die Verwandlung,daß Gregor vor ihr nicht essen würde,969,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+14630,Die Verwandlung,seine beiden Freunde hatten schon ein Weilchen lang mit ganz ruhigen Händen aufgehorcht,971,gold_standard,process,process,process,process,verwandlung,process
+14681,Die Verwandlung,Der Vater wankte mit tastenden Händen zu seinem Sessel,988,gold_standard,process,process,process,process,verwandlung,process
+14690,Die Verwandlung,daß das Aufräumen von Gregors Zimmer ihr vorbehalten blieb,991,gold_standard,stative_event,process,stative_event,process,verwandlung,process
+14717,Die Verwandlung,Gregor erschrak,1000,gold_standard,process,process,process,process,verwandlung,process
+14729,Die Verwandlung,und lag nun faul auf der gleichen Stelle,1004,gold_standard,process,process,process,process,verwandlung,process
+14735,Die Verwandlung,Kein Bitten Gregors half,1006,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+14768,Die Verwandlung,Aber das hohe freie Zimmer ängstigte ihn,1017,gold_standard,stative_event,process,process,stative_event,verwandlung,process
+14780,Die Verwandlung,Begreift ihr es denn nicht,1021,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+14825,Die Verwandlung,ich bin nicht starrköpfig,1036,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+14858,Die Verwandlung,daß er in letzter Zeit so wenig Rücksicht auf die andern nahm,1047,gold_standard,process,process,process,process,verwandlung,process
+14876,Die Verwandlung,denn die Mutter beruhigte sich mit dieser Erklärung,1053,gold_standard,change_of_state,change_of_state,change_of_state,change_of_state,verwandlung,process
+14882,Die Verwandlung,holte mit der Linken eine große Zeitung vom Tisch,1055,gold_standard,process,process,process,process,verwandlung,process
+14912,Die Verwandlung,"und hatte zu tun, den Schrecken über die Bedienerin zu verwinden",1065,gold_standard,process,process,process,process,verwandlung,process
+14930,Die Verwandlung,denn vor Erschöpfung arbeiteten sie schon stumm,1071,gold_standard,process,process,process,process,verwandlung,process
+14945,Die Verwandlung,"habe ich einmal das Geld beisammen, um die Schuld der Eltern an ihn abzuzahlen",1076,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+14972,Die Verwandlung,denn nun konnte er den Prokuristen anhören,1085,gold_standard,non_event,non_event,stative_event,non_event,verwandlung,process
+15011,Die Verwandlung,und Gregor sie mehr als das Violinspiel zu unterhalten schien,1098,gold_standard,process,process,process,process,verwandlung,process
+15095,Die Verwandlung,"klar stand auf der anderen Straßenseite ein Ausschnitt des gegenüberliegenden, endlosen, grauschwarzen Hauses mit seinen hart die Front durchbrechenden regelmäßigen Fenstern",1126,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+15125,Die Verwandlung,daß Gregor wider Erwarten noch zu Hause war,1136,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+15158,Die Verwandlung,hielt ihn aber sofort wieder fest,1147,gold_standard,process,process,process,process,verwandlung,process
+15182,Die Verwandlung,dann wäre vielleicht ein Übereinkommen mit ihm möglich,1155,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15188,Die Verwandlung,Also was nehmen wir jetzt,1157,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15203,Die Verwandlung,der bisher verhältnismäßig gefaßt gewesen war,1162,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+15215,Die Verwandlung,wenn er erschöpft eine Reise beendet hat,1166,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15260,Die Verwandlung,Gerade an der gegenüberliegenden Wand hing eine Photographie Gregors aus seiner Militärzeit,1181,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+15272,Die Verwandlung,sagte er dann,1185,gold_standard,process,process,process,process,verwandlung,process
+15338,Die Verwandlung,sagte die Schwester,1207,gold_standard,process,process,process,process,verwandlung,process
+15341,Die Verwandlung,nahe zusammenrückten,1208,gold_standard,process,process,process,process,verwandlung,process
+15353,Die Verwandlung,"weil er in Gefahr war, den Posten zu verlieren",1212,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15398,Die Verwandlung,in dem es früher war,1227,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+15404,Die Verwandlung,als sei er immer zu seinem Dienste bereit,1229,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15422,Die Verwandlung,Adjes allseits,1235,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15425,Die Verwandlung,und offenbar führte sie die Mutter an der Hand,1236,gold_standard,process,process,process,process,verwandlung,process
+15446,Die Verwandlung,Sie haben vielleicht die letzten Aufträge nicht gelesen,1243,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15524,Die Verwandlung,und die Meldung von seiner Versäumnis längst erstattet,1269,gold_standard,process,process,process,process,verwandlung,process
+15539,Die Verwandlung,welche die anderen bedrängte,1274,gold_standard,process,process,process,process,verwandlung,process
+15542,Die Verwandlung,wo es doch viel bequemer und gemütlicher ist,1275,gold_standard,stative_event,non_event,stative_event,non_event,verwandlung,process
+15644,Die Verwandlung,"aber vielleicht hätten sie es nicht ertragen können, von seinem Essen mehr als durch Hörensagen zu erfahren",1309,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15647,Die Verwandlung,"das nicht irgendwie, wenn auch nur im geheimen, von ihm handelte",1310,gold_standard,stative_event,non_event,stative_event,non_event,verwandlung,process
+15728,Die Verwandlung,Der Haushalt wurde immer mehr eingeschränkt,1337,gold_standard,process,process,process,process,verwandlung,process
+15731,Die Verwandlung,so daß sie alle in die Noten hätten sehen können,1338,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15752,Die Verwandlung,und wegfahren,1345,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15779,Die Verwandlung,Und so ließ sie sich von ihrem Entschlusse durch die Mutter nicht abbringen,1354,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15812,Die Verwandlung,und sie blieb so offen,1365,gold_standard,stative_event,process,process,stative_event,verwandlung,process
+15869,Die Verwandlung,die Gregor für sich gefunden hatte,1384,gold_standard,process,process,process,process,verwandlung,process
+15881,Die Verwandlung,daß er unmöglich im Bett bleiben könne,1388,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+15941,Die Verwandlung,"Dann aber stiegen Herr und Frau Samsa, jeder auf seiner Seite, eiligst aus dem Bett",1408,gold_standard,process,process,process,process,verwandlung,process
+15962,Die Verwandlung,und sehr bald mußte er sich nun endgültig entscheiden,1415,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+15965,Die Verwandlung,daß es mit ihm nicht ganz in Ordnung war,1416,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+15971,Die Verwandlung,seine Gleichgültigkeit gegen alles war viel zu groß,1418,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+15977,Die Verwandlung,was er wollte,1420,gold_standard,stative_event,process,process,stative_event,verwandlung,process
+15989,Die Verwandlung,erst als die Bedienerin sich immer noch nicht entfernen wollte,1424,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16004,Die Verwandlung,hielt sich aber nicht lange auf,1429,gold_standard,non_event,process,non_event,process,verwandlung,process
+16037,Die Verwandlung,hatte sich aufrecht gesetzt,1440,gold_standard,process,process,process,process,verwandlung,process
+16067,Die Verwandlung,wie er sich bald eingestehen mußte,1450,gold_standard,process,process,process,stative_event,verwandlung,process
+16076,Die Verwandlung,"rief mit schreiender, rauher Stimme",1453,gold_standard,process,process,process,process,verwandlung,process
+16094,Die Verwandlung,daß immer gegen Abend die Wohnzimmertür geöffnet wurde,1459,gold_standard,process,process,process,process,verwandlung,process
+16118,Die Verwandlung,Ist den Herren das Spiel vielleicht unangenehm,1467,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16166,Die Verwandlung,ein leichtes Schwingen ging durch den Körper,1483,gold_standard,process,process,process,process,verwandlung,process
+16208,Die Verwandlung,"als er sich, immer auf dieses Zischen horchend, sogar irrte",1497,gold_standard,process,process,process,process,verwandlung,process
+16211,Die Verwandlung,"daß er die feste Absicht gehabt habe, sie auf das Konservatorium zu schicken",1498,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+16292,Die Verwandlung,"Grete nahm nun, ohne sich länger aufzuhalten, soviel Fläschchen",1525,gold_standard,process,process,process,process,verwandlung,process
+16322,Die Verwandlung,wenn früher Gregor zu einer Geschäftsreise ausgerückt war,1535,gold_standard,process,process,process,process,verwandlung,process
+16352,Die Verwandlung,und konnte um acht Uhr tatsächlich auf dem Bahnhof sein,1545,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16355,Die Verwandlung,hoben ihrerseits die Arme,1546,gold_standard,process,process,process,process,verwandlung,process
+16358,Die Verwandlung,denn das Geschäft wird vor sieben Uhr geöffnet,1547,gold_standard,process,non_event,process,non_event,verwandlung,process
+16439,Die Verwandlung,denn die Mutter hörte in ihrem Husten nichts,1574,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16448,Die Verwandlung,Erst bis ihn die Frauen unter den Achseln faßten,1577,gold_standard,process,process,process,process,verwandlung,process
+16457,Die Verwandlung,wie er das komplizierte Schloß aufsperrte,1580,gold_standard,process,process,process,process,verwandlung,process
+16496,Die Verwandlung,wenn er wieder zu uns zurückkommt,1593,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16511,Die Verwandlung,bloß Wut über die schlechte Wartung erfüllte ihn,1598,gold_standard,stative_event,process,process,stative_event,verwandlung,process
+16526,Die Verwandlung,und ich arbeite gern,1603,gold_standard,stative_event,non_event,stative_event,non_event,verwandlung,process
+16541,Die Verwandlung,das man nicht wie einen Feind behandeln durfte,1608,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16571,Die Verwandlung,in eine straffe blaue Uniform mit Goldknöpfen gekleidet,1618,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+16577,Die Verwandlung,und kaum wußte,1620,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+16580,Die Verwandlung,hielt den Kopf geneigt,1621,gold_standard,process,process,process,process,verwandlung,process
+16685,Die Verwandlung,"und erhoffte von beiden, vom Arzt und vom Schlosser, ohne sie eigentlich genau zu scheiden, großartige und überraschende Leistungen",1656,gold_standard,process,process,process,process,verwandlung,process
+16709,Die Verwandlung,"und legte den Kopf auf die Klinke, um die Türe gänzlich zu öffnen",1664,gold_standard,process,process,process,process,verwandlung,process
+16715,Die Verwandlung,Er hat ja auch schon so lange Zeit nichts gegessen,1666,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16718,Die Verwandlung,aber wahrscheinlich desto fester,1667,gold_standard,process,process,process,process,verwandlung,process
+16787,Die Verwandlung,was ist denn,1690,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16814,Die Verwandlung,"und tatsächlich zerschnitt der ein Stück Fleisch noch auf der Schüssel, offenbar um festzustellen",1699,gold_standard,process,process,process,process,verwandlung,process
+16835,Die Verwandlung,"denn der Vater hatte sich entschlossen, ihn zu bombardieren",1706,gold_standard,process,process,process,process,verwandlung,process
+16853,Die Verwandlung,Und während Gregor dies alles hastig ausstieß,1712,gold_standard,process,process,process,process,verwandlung,process
+16895,Die Verwandlung,Das Mädchen war natürlich in ihrer Küche eingesperrt,1726,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+16898,Die Verwandlung,schob sich durch die Öffnung,1727,gold_standard,process,process,process,process,verwandlung,process
+16901,Die Verwandlung,schleuderte die Bedienerin einfach in Gregors Zimmer,1728,gold_standard,process,process,process,process,verwandlung,process
+16925,Die Verwandlung,sagte Gregor langsam und bedächtig,1736,gold_standard,process,process,process,process,verwandlung,process
+16931,Die Verwandlung,Also weiter geht es nicht,1738,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16940,Die Verwandlung,und mit einer halb unbewußten Wendung und nicht ohne eine leichte Scham eilte er unter das Kanapee,1741,gold_standard,process,process,process,process,verwandlung,process
+16964,Die Verwandlung,und die er überdies nicht beherrschen konnte,1749,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+16982,Die Verwandlung,aber die Strafe blieb für die Mutter nicht aus,1755,gold_standard,process,process,process,process,verwandlung,process
+16988,Die Verwandlung,"die Eltern wagten gar nicht, sich auf ihre eigenen Sessel zu setzen",1757,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17027,Die Verwandlung,"er hatte also eine lange Zeit, um ungestört zu überlegen",1770,gold_standard,process,process,process,stative_event,verwandlung,process
+17072,Die Verwandlung,sie trat zur Seite,1785,gold_standard,process,process,process,process,verwandlung,process
+17111,Die Verwandlung,und das nahm sich allerdings auffallend aus,1798,gold_standard,stative_event,process,stative_event,process,verwandlung,process
+17141,Die Verwandlung,Sie hatten sich nicht viel Ruhe gegönnt,1808,gold_standard,process,process,process,process,verwandlung,process
+17165,Die Verwandlung,Und jetzt,1816,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17171,Die Verwandlung,und sah mit Spannung herein,1818,gold_standard,process,process,process,process,verwandlung,process
+17195,Die Verwandlung,und Gregor hätte doch nicht vernachlässigt werden brauchen,1826,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17222,Die Verwandlung,"und war bereit, ihm zu helfen",1835,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+17231,Die Verwandlung,er ist vielleicht schwer krank,1838,gold_standard,non_event,non_event,stative_event,non_event,verwandlung,process
+17246,Die Verwandlung,was sollen wir aber tun,1843,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17252,Die Verwandlung,er fühlte keine Behinderung mehr,1845,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+17258,Die Verwandlung,"das Kinn auf dem Geländer, sah er noch zum letzten Male zurück",1847,gold_standard,process,process,process,process,verwandlung,process
+17261,Die Verwandlung,der fast das ganze Jahr außerhalb des Geschäfts ist,1848,gold_standard,stative_event,non_event,non_event,stative_event,verwandlung,process
+17318,Die Verwandlung,Wie lange du heute schon wieder nähst,1867,gold_standard,stative_event,process,stative_event,process,verwandlung,process
+17336,Die Verwandlung,unter den buschigen Augenbrauen drang der Blick der schwarzen Augen frisch und aufmerksam hervor,1873,gold_standard,process,process,process,process,verwandlung,process
+17399,Die Verwandlung,entfalteten die Servietten,1894,gold_standard,process,process,process,process,verwandlung,process
+17426,Die Verwandlung,und wie sie alles hastig in einen Kübel schüttete,1903,gold_standard,process,process,process,process,verwandlung,process
+17438,Die Verwandlung,"und daß die Schwester, ihn nicht sehen konnte",1907,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17480,Die Verwandlung,Der Rücken schien hart zu sein,1921,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+17537,Die Verwandlung,"Gregor hatte, von dem Spiele angezogen, sich ein wenig weiter vorgewagt",1940,gold_standard,process,process,process,process,verwandlung,process
+17579,Die Verwandlung,er hatte in diesen fünf Jahren viel Fett angesetzt,1954,gold_standard,process,process,process,change_of_state,verwandlung,process
+17606,Die Verwandlung,man sieht ihn nicht,1963,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17654,Die Verwandlung,"und er flog, heftig blutend, weit in sein Zimmer hinein",1979,gold_standard,process,process,process,process,verwandlung,process
+17660,Die Verwandlung,Gregor lag matt da,1981,gold_standard,process,process,process,process,verwandlung,process
+17666,Die Verwandlung,Seht nur,1983,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17726,Die Verwandlung,fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt,2003,gold_standard,change_of_state,process,change_of_state,process,verwandlung,process
+17729,Die Verwandlung,aber vielleicht einmal in der Woche,2004,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17750,Die Verwandlung,daß in der ganzen Wohnung von ihrem Kommen an kein ruhiger Schlaf mehr möglich war,2011,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17753,Die Verwandlung,sagte Gregor,2012,gold_standard,process,process,process,process,verwandlung,process
+17783,Die Verwandlung,und horchte,2022,gold_standard,process,process,process,process,verwandlung,process
+17819,Die Verwandlung,man atmete freier,2034,gold_standard,process,process,process,process,verwandlung,process
+17831,Die Verwandlung,mußte da der Prokurist selbst kommen,2038,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17849,Die Verwandlung,Nun mußte die Schwester im Verein mit der Mutter auch kochen,2044,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+17879,Die Verwandlung,das Ganze sah wirklich nur wie ein zufällig über das Kanapee geworfenes Leintuch aus,2054,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+17882,Die Verwandlung,er hätte sie krank machen können,2055,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17885,Die Verwandlung,"Wer hatte in dieser abgearbeiteten und übermüdeten Familie Zeit, sich um Gregor mehr zu kümmern",2056,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+17906,Die Verwandlung,"und vor der schreienden Schwester die Mutter hervoreilte, im Hemd",2063,gold_standard,process,process,process,process,verwandlung,process
+17912,Die Verwandlung,und war dadurch recht schwerfällig geworden,2065,gold_standard,process,process,change_of_state,process,verwandlung,process
+17936,Die Verwandlung,kein Bitten wurde auch verstanden,2073,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+17975,Die Verwandlung,daß das Gregor war,2086,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+17993,Die Verwandlung,"Öfters während der kurzen Aufenthalte Gregors in der Stadt wurde in den Gesprächen mit der Schwester das Konservatorium erwähnt, aber immer nur als schöner Traum",2092,gold_standard,process,process,process,process,verwandlung,process
+18065,Die Verwandlung,Also was wollen Sie eigentlich,2116,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18068,Die Verwandlung,Nur mit dem letzten Blick sah er noch,2117,gold_standard,process,process,process,process,verwandlung,process
+18071,Die Verwandlung,Besonders in der ersten Zeit gab es kein Gespräch,2118,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+18080,Die Verwandlung,es klang durchs ganze Treppenhaus,2121,gold_standard,process,process,process,process,verwandlung,process
+18086,Die Verwandlung,die Zukunft Gregors und seiner Familie hing doch davon ab,2123,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+18116,Die Verwandlung,"entschlossen, den zögernden Besucher doch irgendwie hereinzubringen oder doch wenigstens zu erfahren",2133,gold_standard,stative_event,non_event,stative_event,non_event,verwandlung,process
+18125,Die Verwandlung,Aber Gregor hatte jetzt keine Zeit für seine Eltern,2136,gold_standard,non_event,non_event,stative_event,non_event,verwandlung,process
+18140,Die Verwandlung,ob die Speise vielleicht nur verkostet oder - der häufigste Fall - gänzlich unberührt war,2141,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+18149,Die Verwandlung,mußte er eine Unzahl von Bewegungen ausführen,2144,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+18245,Die Verwandlung,was und wieviel sie von dem Vorgefallenen wußte,2176,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+18353,Die Verwandlung,wenn er etwas sagen wollte,2212,gold_standard,stative_event,process,process,stative_event,verwandlung,process
+18359,Die Verwandlung,wie heute ihm,2214,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18362,Die Verwandlung,Und so flüchtete er sich zur Tür seines Zimmers,2215,gold_standard,process,process,process,process,verwandlung,process
+18365,Die Verwandlung,man solle den Kasten doch lieber hier lassen,2216,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18442,Die Verwandlung,daß er sich vorläufig ruhig verhalten und durch Geduld und größte Rücksichtnahme der Familie die Unannehmlichkeiten erträglich machen müsse,2242,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18466,Die Verwandlung,über dem Tisch hing das Bild,2250,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+18475,Die Verwandlung,"an das Geländer gelehnt, sahen sie zu, wie die drei Herren zwar langsam, aber ständig die lange Treppe hinunterstiegen",2253,gold_standard,process,process,process,process,verwandlung,process
+18490,Die Verwandlung,wie er die Hand gegen den offenen Mund drückte und langsam zurückwich,2258,gold_standard,process,process,process,process,verwandlung,process
+18496,Die Verwandlung,Ja also darüber müssen Sie sich keine Sorge machen,2260,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18502,Die Verwandlung,schon sieben Uhr und noch immer ein solcher Nebel,2262,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18511,Die Verwandlung,Aber dann ging natürlich wie immer das Dienstmädchen festen Schrittes zur Tür und öffnete,2265,gold_standard,process,process,process,process,verwandlung,process
+18520,Die Verwandlung,"Er mußte sich erst langsam um den einen Türflügel herumdrehen, und zwar sehr vorsichtig",2268,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18550,Die Verwandlung,"Ja, aber war es möglich, dieses möbelerschütternde Läuten ruhig zu verschlafen",2278,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18604,Die Verwandlung,"und es war sein geheimer Plan, sie nächstes Jahr, ohne Rücksicht auf die großen Kosten auf das Konservatorium zu schicken",2296,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+18616,Die Verwandlung,Zwei Tage lang waren bei allen Mahlzeiten Beratungen darüber zu hören,2300,gold_standard,process,process,process,process,verwandlung,process
+18628,Die Verwandlung,Hier und da stand er vom Tische auf,2304,gold_standard,process,process,process,process,verwandlung,process
+18631,Die Verwandlung,will offenbar die ganze Wohnung einnehmen,2305,gold_standard,stative_event,stative_event,stative_event,stative_event,verwandlung,process
+18640,Die Verwandlung,sich mit der Last niederbeugen,2308,gold_standard,non_event,non_event,non_event,non_event,verwandlung,process
+18646,Die Verwandlung,und es in Bewegung brachte,2310,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+18670,Die Verwandlung,"Ohne jetzt mehr nachzudenken, womit man Gregor einen besonderen Gefallen machen könnte",2318,gold_standard,non_event,non_event,process,non_event,verwandlung,process
+37541,Krambambuli,bis der Schlaf ihn übermannte,13,gold_standard,process,process,process,process,krambambuli,process
+37628,Krambambuli,So fand ihn die gerichtliche Kommission,42,gold_standard,process,process,process,process,krambambuli,process
+37655,Krambambuli,schau doch,51,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+37730,Krambambuli,Doch nein,76,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+37829,Krambambuli,"und auf seiner Schulter, am wohlbekannten Juchtenriemen, der Hinterlader des Oberförsters",109,gold_standard,stative_event,stative_event,stative_event,stative_event,krambambuli,process
+37988,Krambambuli,als zu anderer Zeit geschehen wäre,162,gold_standard,non_event,non_event,stative_event,non_event,krambambuli,process
+38027,Krambambuli,"und als die gute, schöne Dame begann",175,gold_standard,process,process,process,process,krambambuli,process
+38054,Krambambuli,richtete der Hund sich würde- und respektvoll auf,184,gold_standard,process,non_event,process,non_event,krambambuli,process
+38057,Krambambuli,den sein Besitz erregte,185,gold_standard,change_of_state,process,process,change_of_state,krambambuli,process
+38102,Krambambuli,Sie hat zu lange mit aufgesetzter Kapsel im feuchten Wald am Baum gelehnt,200,gold_standard,stative_event,stative_event,stative_event,stative_event,krambambuli,process
+38111,Krambambuli,Und makellos war alles an dem ganzen Hunde von der Klaue bis zu der feinen Witternase,203,gold_standard,stative_event,stative_event,stative_event,stative_event,krambambuli,process
+38120,Krambambuli,und fragte,206,gold_standard,process,process,process,process,krambambuli,process
+38183,Krambambuli,Einmal winselt er,227,gold_standard,process,process,process,process,krambambuli,process
+38195,Krambambuli,"Erst nach einem heißen Kampfe gelang es Herrn Hopp, die Besitzergreifung des Hundes zu vollziehen",231,gold_standard,process,process,process,process,krambambuli,process
+38216,Krambambuli,Übel nahmen er und sein Herr dem Oberförster nichts,238,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+38222,Krambambuli,und der Hund begann augenblicklich mit dem Schwanze auf den Boden zu klopfen,240,gold_standard,process,process,process,process,krambambuli,process
+38252,Krambambuli,der Vagabund gab den Hund,250,gold_standard,process,process,process,process,krambambuli,process
+38300,Krambambuli,Ich kann es mir denken,266,gold_standard,stative_event,non_event,non_event,non_event,krambambuli,process
+38303,Krambambuli,er ist heil,267,gold_standard,stative_event,stative_event,stative_event,stative_event,krambambuli,process
+38327,Krambambuli,und leckte die Freudentränen ab,275,gold_standard,process,process,process,process,krambambuli,process
+38354,Krambambuli,Einer von ihnen sagte zu dem Jäger,284,gold_standard,process,process,process,process,krambambuli,process
+38390,Krambambuli,daß die kleinen Leute eine härtere Behandlung erlitten,296,gold_standard,process,process,process,process,krambambuli,process
+38402,Krambambuli,Die Linden standen just in schönster Blüte,300,gold_standard,stative_event,stative_event,stative_event,stative_event,krambambuli,process
+38450,Krambambuli,als höre er etwas im Laube rascheln,316,gold_standard,non_event,non_event,process,non_event,krambambuli,process
+38462,Krambambuli,der sich ihm näherte,320,gold_standard,process,process,process,process,krambambuli,process
+38480,Krambambuli,und mir nie,326,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+38492,Krambambuli,die ihm gestellt wurde,330,gold_standard,process,process,process,process,krambambuli,process
+38555,Krambambuli,Was half's,351,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+38642,Krambambuli,und dachte anfangs gar nichts,380,gold_standard,non_event,non_event,process,non_event,krambambuli,process
+38654,Krambambuli,bis er zwischen den Bäumen verschwunden war,384,gold_standard,process,process,process,process,krambambuli,process
+38663,Krambambuli,das einen so ansieht,387,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+38726,Krambambuli,wenn es auch statt eines toten ein lebendiger gewesen wäre,408,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+38741,Krambambuli,trat wieder ans Fenster,413,gold_standard,process,process,process,process,krambambuli,process
+38819,Krambambuli,und der Hund macht kehrt,439,gold_standard,process,process,process,process,krambambuli,process
+38834,Krambambuli,nur die Patronen herausgenommen,444,gold_standard,process,process,process,process,krambambuli,process
+38840,Krambambuli,Der Krambambuli aber gähnte laut und wegwerfend,446,gold_standard,process,process,process,process,krambambuli,process
+38870,Krambambuli,stürzt rücklings hin,456,gold_standard,process,process,process,process,krambambuli,process
+38906,Krambambuli,So wenigstens meint der Herr Revierjäger Hopp,468,gold_standard,stative_event,process,process,process,krambambuli,non_event
+38915,Krambambuli,konnte er sich eines schlimmen Vorgefühls nicht erwehren,471,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+38957,Krambambuli,die das Gerücht als die Geliebte des »Gelben« bezeichnete,485,gold_standard,stative_event,process,process,process,krambambuli,process
+38972,Krambambuli,riech doch,490,gold_standard,non_event,non_event,non_event,non_event,krambambuli,process
+39005,Krambambuli,dachte er,501,gold_standard,process,process,process,process,krambambuli,process
+39047,Krambambuli,sprang an seinem Herrn empor,515,gold_standard,process,process,process,process,krambambuli,process
+39065,Krambambuli,keucht kurz und laut,521,gold_standard,process,process,process,process,krambambuli,process
+39097,Krambambuli,"und sind überzeugt, mit nichts anderem soviel Ehre einlegen zu können als mit dem Krambambuli",532,gold_standard,stative_event,stative_event,stative_event,stative_event,krambambuli,process

@@ -433625,27 +433625,6 @@
                 "tag": "stative_event"
             },
             {
-                "annotation": "wohin er wollte",
-                "properties": {
-                    "mental": [
-                        "yes"
-                    ],
-                    "representation_type": [
-                        "narrator_speech"
-                    ],
-                    "unpredictable": [
-                        1
-                    ]
-                },
-                "spans": [
-                    [
-                        33522,
-                        33537
-                    ]
-                ],
-                "tag": "stative_event"
-            },
-            {
                 "annotation": "und schon glaubte er",
                 "properties": {
                     "mental": [
